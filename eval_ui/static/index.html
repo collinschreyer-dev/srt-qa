@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section 508 Pipeline Evaluation</title>
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --clr-bg:        #f4f6f9;
+      --clr-surface:   #ffffff;
+      --clr-primary:   #2563eb;
+      --clr-primary-h: #1d4ed8;
+      --clr-accent:    #10b981;
+      --clr-danger:    #ef4444;
+      --clr-warning:   #f59e0b;
+      --clr-text:      #1e293b;
+      --clr-muted:     #64748b;
+      --clr-border:    #e2e8f0;
+      --clr-header:    #0f172a;
+      --radius:        8px;
+      --shadow:        0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+      --shadow-lg:     0 4px 12px rgba(0,0,0,.1);
+      --font:          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono:          "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--clr-bg);
+      color: var(--clr-text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ── Header ───────────────────────────────────────────── */
+    .header {
+      background: var(--clr-header);
+      color: #fff;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-lg);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-icon {
+      font-size: 24px;
+    }
+
+    .header h1 {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+    }
+
+    .header .subtitle {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-left: auto;
+    }
+
+    /* ── Main Layout ──────────────────────────────────────── */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* ── Card ─────────────────────────────────────────────── */
+    .card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .card-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--clr-border);
+      font-weight: 600;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    /* ── Upload Panel ─────────────────────────────────────── */
+    #upload-zone {
+      border: 2px dashed var(--clr-border);
+      border-radius: var(--radius);
+      padding: 40px 20px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color .2s, background .2s;
+    }
+
+    #upload-zone:hover,
+    #upload-zone.drag-over {
+      border-color: var(--clr-primary);
+      background: rgba(37, 99, 235, .04);
+    }
+
+    #upload-zone .upload-icon {
+      font-size: 40px;
+      margin-bottom: 8px;
+    }
+
+    #upload-zone .upload-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    #upload-zone .upload-hint {
+      font-size: 13px;
+      color: var(--clr-muted);
+    }
+
+    #file-input {
+      display: none;
+    }
+
+    .upload-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    /* ── Buttons ──────────────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .15s, opacity .15s;
+    }
+
+    .btn:disabled {
+      opacity: .45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--clr-primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--clr-primary-h);
+    }
+
+    .btn-success {
+      background: var(--clr-accent);
+      color: #fff;
+    }
+
+    .btn-success:hover:not(:disabled) {
+      background: #059669;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--clr-primary);
+      border: 1px solid var(--clr-primary);
+    }
+
+    .btn-outline:hover:not(:disabled) {
+      background: rgba(37, 99, 235, .06);
+    }
+
+    /* ── File List ────────────────────────────────────────── */
+    #file-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    #file-list:empty::after {
+      content: "No files uploaded yet.";
+      color: var(--clr-muted);
+      font-size: 13px;
+      font-style: italic;
+    }
+
+    .file-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--clr-bg);
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .file-item .file-icon {
+      font-size: 18px;
+    }
+
+    .file-item .file-name {
+      font-weight: 500;
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .file-item .file-size {
+      color: var(--clr-muted);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    /* ── Status Bar ───────────────────────────────────────── */
+    .status-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 20px;
+      background: var(--clr-bg);
+      border-radius: var(--radius);
+      font-size: 14px;
+    }
+
+    #status-text {
+      flex: 1;
+      color: var(--clr-muted);
+    }
+
+    /* ── Controls Row ─────────────────────────────────────── */
+    .controls-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* ── Pipeline View ────────────────────────────────────── */
+    #pipeline-view:empty::after {
+      content: "Pipeline results will appear here after analysis starts.";
+      color: var(--clr-muted);
+      font-size: 13px;
+      font-style: italic;
+      display: block;
+      text-align: center;
+      padding: 32px 0;
+    }
+
+    /* Per-document accordion */
+    .doc-accordion {
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .doc-accordion-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      background: var(--clr-bg);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      user-select: none;
+      transition: background .15s;
+    }
+
+    .doc-accordion-header:hover {
+      background: #e8ecf1;
+    }
+
+    .doc-accordion-header .chevron {
+      transition: transform .2s;
+      font-size: 12px;
+    }
+
+    .doc-accordion-header.expanded .chevron {
+      transform: rotate(90deg);
+    }
+
+    .doc-accordion-body {
+      display: none;
+      padding: 16px;
+    }
+
+    .doc-accordion-body.open {
+      display: block;
+    }
+
+    /* Stage cards inside accordion */
+    .stage-card {
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .stage-card-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      background: #fafbfc;
+    }
+
+    .stage-card-header:hover {
+      background: #f1f5f9;
+    }
+
+    .stage-card-body {
+      display: none;
+      padding: 12px 14px;
+      border-top: 1px solid var(--clr-border);
+    }
+
+    .stage-card-body.open {
+      display: block;
+    }
+
+    /* Status badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+    }
+
+    .badge-pending   { background: #f1f5f9; color: var(--clr-muted); }
+    .badge-running   { background: #dbeafe; color: var(--clr-primary); }
+    .badge-complete  { background: #d1fae5; color: #065f46; }
+    .badge-error     { background: #fee2e2; color: #991b1b; }
+
+    /* JSON display */
+    .json-display {
+      background: #1e293b;
+      color: #e2e8f0;
+      padding: 14px;
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.5;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    /* LLM Interaction sections */
+    .llm-section {
+      margin-top: 12px;
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .llm-section-header {
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      background: #fef3c7;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .llm-section-header:hover {
+      background: #fde68a;
+    }
+
+    .llm-section-body {
+      display: none;
+      padding: 12px;
+    }
+
+    .llm-section-body.open {
+      display: block;
+    }
+
+    .llm-prompt, .llm-response {
+      margin-bottom: 10px;
+    }
+
+    .llm-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      margin-bottom: 4px;
+    }
+
+    .llm-label-prompt  { color: var(--clr-primary); }
+    .llm-label-response { color: var(--clr-accent); }
+
+    .llm-text {
+      background: #f8fafc;
+      border: 1px solid var(--clr-border);
+      border-radius: 4px;
+      padding: 10px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+
+    .llm-meta {
+      font-size: 11px;
+      color: var(--clr-muted);
+      margin-top: 6px;
+    }
+
+    /* ── RAG Matches Panel ─────────────────────────────────── */
+    .rag-matches-container {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .rag-matches-meta {
+      font-size: 13px;
+      color: var(--clr-muted);
+      margin-bottom: 4px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .rag-matches-meta .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .match-card {
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: border-color .15s;
+    }
+
+    .match-card.meaningful {
+      border-left: 3px solid var(--clr-accent);
+    }
+
+    .match-card.not-meaningful {
+      border-left: 3px solid var(--clr-warning);
+      opacity: .85;
+    }
+
+    .match-card-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      background: #fafbfc;
+      flex-wrap: wrap;
+    }
+
+    .match-card-header:hover {
+      background: #f1f5f9;
+    }
+
+    .match-card-body {
+      display: none;
+      padding: 12px 14px;
+      border-top: 1px solid var(--clr-border);
+      font-size: 13px;
+    }
+
+    .match-card-body.open {
+      display: block;
+    }
+
+    .match-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+    }
+
+    .match-badge-meaningful { background: #d1fae5; color: #065f46; }
+    .match-badge-not-meaningful { background: #fef3c7; color: #92400e; }
+    .match-badge-fp { background: #fee2e2; color: #991b1b; }
+
+    .match-score-bar {
+      display: inline-block;
+      width: 60px;
+      height: 6px;
+      background: #e2e8f0;
+      border-radius: 3px;
+      overflow: hidden;
+      vertical-align: middle;
+    }
+
+    .match-score-fill {
+      height: 100%;
+      border-radius: 3px;
+      transition: width .3s;
+    }
+
+    .match-field {
+      margin-bottom: 10px;
+    }
+
+    .match-field-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      color: var(--clr-muted);
+      margin-bottom: 3px;
+    }
+
+    .match-field-value {
+      background: #f8fafc;
+      border: 1px solid var(--clr-border);
+      border-radius: 4px;
+      padding: 8px 10px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+
+    .match-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .match-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 500;
+      background: #f1f5f9;
+      color: var(--clr-text);
+    }
+
+    .match-tag.tag-green { background: #d1fae5; color: #065f46; }
+    .match-tag.tag-blue  { background: #dbeafe; color: #1e40af; }
+    .match-tag.tag-amber { background: #fef3c7; color: #92400e; }
+    .match-tag.tag-red   { background: #fee2e2; color: #991b1b; }
+
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 700px) {
+      .match-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── Document Viewer ──────────────────────────────────── */
+    .doc-viewer {
+      max-height: 400px;
+      overflow-y: auto;
+      background: #f8fafc;
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      padding: 14px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .doc-viewer-meta {
+      font-size: 12px;
+      color: var(--clr-muted);
+      margin-bottom: 8px;
+    }
+
+    /* ── View Toggle ──────────────────────────────────────── */
+    .view-toggle {
+      display: inline-flex;
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .view-toggle button {
+      padding: 6px 14px;
+      border: none;
+      background: transparent;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--clr-muted);
+      transition: background .15s, color .15s;
+    }
+
+    .view-toggle button.active {
+      background: var(--clr-primary);
+      color: #fff;
+    }
+
+    .view-toggle button:not(.active):hover {
+      background: var(--clr-bg);
+    }
+
+    /* ── Summary Panel ────────────────────────────────────── */
+    #summary-panel {
+      display: none;
+    }
+
+    #summary-panel.visible {
+      display: block;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--clr-border);
+    }
+
+    .summary-table th {
+      background: var(--clr-bg);
+      font-weight: 600;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+      color: var(--clr-muted);
+    }
+
+    .compliance-yes { color: #065f46; font-weight: 600; }
+    .compliance-no  { color: #991b1b; font-weight: 600; }
+
+    /* ── Download Button ──────────────────────────────────── */
+    #download-btn {
+      display: none;
+    }
+
+    #download-btn.visible {
+      display: inline-flex;
+    }
+
+    /* ── Loading Spinner ──────────────────────────────────── */
+    .spinner {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 2px solid var(--clr-border);
+      border-top-color: var(--clr-primary);
+      border-radius: 50%;
+      animation: spin .6s linear infinite;
+    }
+
+    .spinner-lg {
+      width: 24px;
+      height: 24px;
+      border-width: 3px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ── Stage Running Indicator ──────────────────────────── */
+    .stage-running-indicator {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 0;
+      color: var(--clr-primary);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .stage-error-msg {
+      color: var(--clr-danger);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 8px 0;
+    }
+
+    /* ── Stage Step Number ────────────────────────────────── */
+    .stage-step-num {
+      background: var(--clr-primary);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+    }
+
+    /* ── Stage Description Block ──────────────────────────── */
+    .stage-description {
+      background: #f0f4ff;
+      border: 1px solid #dbeafe;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .stage-desc-what {
+      font-size: 13px;
+      color: var(--clr-text);
+      line-height: 1.5;
+      margin-bottom: 6px;
+    }
+
+    .stage-desc-why {
+      font-size: 12px;
+      color: var(--clr-muted);
+      line-height: 1.5;
+    }
+
+    .why-label {
+      font-weight: 600;
+      color: #4b5563;
+    }
+
+    /* ── Friendly Summary Styles ──────────────────────────── */
+    .friendly-summary {
+      margin-bottom: 12px;
+    }
+
+    .summary-cards {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .summary-metric {
+      background: var(--clr-bg);
+      border: 1px solid var(--clr-border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      min-width: 120px;
+      text-align: center;
+      flex: 1;
+    }
+
+    .summary-metric-icon {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+    .summary-metric-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+      color: var(--clr-muted);
+      margin-bottom: 2px;
+    }
+
+    .summary-metric-value {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--clr-text);
+    }
+
+    /* ── Verdict Banner ───────────────────────────────────── */
+    .verdict-banner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .verdict-banner.verdict-yes {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+    }
+
+    .verdict-banner.verdict-no {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+    }
+
+    .verdict-banner.verdict-sm {
+      padding: 10px 14px;
+    }
+
+    .verdict-icon {
+      font-size: 24px;
+    }
+
+    .verdict-sm .verdict-icon {
+      font-size: 18px;
+    }
+
+    .verdict-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--clr-text);
+    }
+
+    .verdict-sm .verdict-text {
+      font-size: 13px;
+    }
+
+    .verdict-confidence {
+      margin-left: auto;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--clr-muted);
+    }
+
+    /* ── Summary Explanation ───────────────────────────────── */
+    .summary-explanation {
+      background: #f8fafc;
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--clr-text);
+      margin-bottom: 8px;
+    }
+
+    .explanation-label {
+      font-weight: 600;
+      color: var(--clr-primary);
+    }
+
+    .summary-note {
+      font-size: 13px;
+      color: var(--clr-muted);
+      margin-bottom: 8px;
+    }
+
+    .summary-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .summary-list li {
+      padding: 8px 12px;
+      border-left: 3px solid var(--clr-primary);
+      background: #f8fafc;
+      margin-bottom: 6px;
+      border-radius: 0 6px 6px 0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .recommendations-list li {
+      border-left-color: var(--clr-accent);
+    }
+
+    .rec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      background: var(--clr-accent);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 11px;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    /* ── ICT Chips ────────────────────────────────────────── */
+    .ict-chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .ict-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      background: #dbeafe;
+      color: #1e40af;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* ── Match Pair (for match explanation) ────────────────── */
+    .match-pair {
+      margin-bottom: 10px;
+    }
+
+    .match-pair-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      color: var(--clr-muted);
+      margin-bottom: 4px;
+    }
+
+    .match-pair-value {
+      background: #f8fafc;
+      border: 1px solid var(--clr-border);
+      border-radius: 4px;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.5;
+      max-height: 150px;
+      overflow-y: auto;
+    }
+
+    /* ── Raw Data Toggle ──────────────────────────────────── */
+    .raw-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border: 1px solid var(--clr-border);
+      border-radius: 4px;
+      background: transparent;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--clr-muted);
+      cursor: pointer;
+      margin-top: 4px;
+      margin-bottom: 4px;
+      transition: background .15s, color .15s;
+    }
+
+    .raw-toggle-btn:hover {
+      background: var(--clr-bg);
+      color: var(--clr-text);
+    }
+
+    /* ── Pipeline Overview ────────────────────────────────── */
+    .pipeline-overview {
+      margin-bottom: 8px;
+    }
+
+    .pipeline-overview-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--clr-text);
+      margin-bottom: 10px;
+    }
+
+    /* ── LLM Section (Redesigned) ─────────────────────────── */
+    .llm-friendly-desc {
+      font-size: 13px;
+      color: var(--clr-text);
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+
+    .llm-meta-bar {
+      font-size: 12px;
+      color: var(--clr-muted);
+      margin-bottom: 10px;
+      padding: 6px 10px;
+      background: var(--clr-bg);
+      border-radius: 4px;
+    }
+
+    .llm-expandable {
+      margin-bottom: 8px;
+    }
+
+    .llm-expand-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 12px;
+      border: 1px solid var(--clr-border);
+      border-radius: 4px;
+      background: transparent;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--clr-primary);
+      cursor: pointer;
+      margin-bottom: 4px;
+      transition: background .15s;
+    }
+
+    .llm-expand-btn:hover {
+      background: rgba(37, 99, 235, .06);
+    }
+
+    .llm-expand-btn-response {
+      color: var(--clr-accent);
+    }
+
+    .llm-expand-btn-response:hover {
+      background: rgba(16, 185, 129, .06);
+    }
+
+    /* ── Utility ──────────────────────────────────────────── */
+    .hidden { display: none !important; }
+    .mt-12 { margin-top: 12px; }
+    .mt-16 { margin-top: 16px; }
+    .text-center { text-align: center; }
+    .text-muted { color: var(--clr-muted); }
+    .text-sm { font-size: 13px; }
+
+    /* ── Settings Panel ───────────────────────────────────── */
+    .settings-toggle-btn {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.2);
+      color: #94a3b8;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background .15s, color .15s, border-color .15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .settings-toggle-btn:hover {
+      background: rgba(255,255,255,.08);
+      color: #e2e8f0;
+      border-color: rgba(255,255,255,.3);
+    }
+
+    .settings-toggle-btn.has-key {
+      border-color: #10b981;
+      color: #6ee7b7;
+    }
+
+    .settings-drawer {
+      display: none;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      padding: 20px;
+      margin-bottom: 0;
+    }
+
+    .settings-drawer.open {
+      display: block;
+    }
+
+    .settings-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 700px) {
+      .settings-grid { grid-template-columns: 1fr; }
+    }
+
+    .settings-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .settings-field.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .settings-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+      color: var(--clr-muted);
+    }
+
+    .settings-input {
+      padding: 8px 12px;
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: var(--font);
+      background: var(--clr-bg);
+      color: var(--clr-text);
+      transition: border-color .15s;
+    }
+
+    .settings-input:focus {
+      outline: none;
+      border-color: var(--clr-primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, .1);
+    }
+
+    .settings-input::placeholder {
+      color: #94a3b8;
+    }
+
+    .settings-select {
+      padding: 8px 12px;
+      border: 1px solid var(--clr-border);
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: var(--font);
+      background: var(--clr-bg);
+      color: var(--clr-text);
+      cursor: pointer;
+    }
+
+    .settings-range-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .settings-range {
+      flex: 1;
+      accent-color: var(--clr-primary);
+    }
+
+    .settings-range-value {
+      font-size: 14px;
+      font-weight: 600;
+      font-family: var(--mono);
+      min-width: 40px;
+      text-align: right;
+      color: var(--clr-text);
+    }
+
+    .settings-hint {
+      font-size: 11px;
+      color: #94a3b8;
+      line-height: 1.4;
+    }
+
+    .settings-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--clr-border);
+    }
+
+    .settings-status {
+      font-size: 13px;
+      color: var(--clr-muted);
+    }
+
+    .settings-status.success {
+      color: #10b981;
+      font-weight: 600;
+    }
+
+    .settings-status.error {
+      color: var(--clr-danger);
+      font-weight: 600;
+    }
+
+    .key-status-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-right: 2px;
+    }
+
+    .key-status-dot.connected { background: #10b981; }
+    .key-status-dot.disconnected { background: #ef4444; }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ Header ═══ -->
+  <header class="header">
+    <span class="header-icon">🔍</span>
+    <h1>Section 508 Pipeline Evaluation</h1>
+    <span class="subtitle">Compliance Analysis Transparency Tool</span>
+    <button class="settings-toggle-btn" id="settings-toggle" title="AI Settings">
+      ⚙️ Settings
+    </button>
+  </header>
+
+  <!-- ═══ Main Content ═══ -->
+  <main class="main">
+
+    <!-- ── Settings Drawer ── -->
+    <div class="settings-drawer" id="settings-drawer">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+        <span style="font-size:18px;">⚙️</span>
+        <span style="font-size:15px;font-weight:600;">AI Provider Settings</span>
+        <span class="settings-hint" style="margin-left:auto;">Configure your AI model and parameters</span>
+      </div>
+
+      <div class="settings-grid">
+        <!-- API Key -->
+        <div class="settings-field full-width">
+          <label class="settings-label" for="setting-api-key">OpenAI API Key</label>
+          <input type="password" class="settings-input" id="setting-api-key"
+                 placeholder="sk-proj-..." autocomplete="off">
+          <div class="settings-hint">Your key stays in your browser session and is sent only to your server. Never stored on disk.</div>
+        </div>
+
+        <!-- Model -->
+        <div class="settings-field">
+          <label class="settings-label" for="setting-model">Model</label>
+          <select class="settings-select" id="setting-model">
+            <option value="gpt-4o">GPT-4o</option>
+            <option value="gpt-4o-mini">GPT-4o Mini</option>
+            <option value="gpt-4-turbo">GPT-4 Turbo</option>
+            <option value="gpt-4">GPT-4</option>
+            <option value="gpt-3.5-turbo">GPT-3.5 Turbo</option>
+            <option value="o3-mini">o3-mini</option>
+          </select>
+        </div>
+
+        <!-- Max Tokens -->
+        <div class="settings-field">
+          <label class="settings-label" for="setting-max-tokens">Max Tokens</label>
+          <select class="settings-select" id="setting-max-tokens">
+            <option value="2048">2,048</option>
+            <option value="4096" selected>4,096</option>
+            <option value="8192">8,192</option>
+            <option value="16384">16,384</option>
+          </select>
+          <div class="settings-hint">Maximum response length from the AI</div>
+        </div>
+
+        <!-- Temperature -->
+        <div class="settings-field">
+          <label class="settings-label">Temperature</label>
+          <div class="settings-range-row">
+            <input type="range" class="settings-range" id="setting-temperature"
+                   min="0" max="2" step="0.05" value="0.3">
+            <span class="settings-range-value" id="temp-display">0.30</span>
+          </div>
+          <div class="settings-hint">Lower = more focused and deterministic. Higher = more creative.</div>
+        </div>
+
+        <!-- Top P -->
+        <div class="settings-field">
+          <label class="settings-label">Top P</label>
+          <div class="settings-range-row">
+            <input type="range" class="settings-range" id="setting-top-p"
+                   min="0" max="1" step="0.05" value="1.0">
+            <span class="settings-range-value" id="topp-display">1.00</span>
+          </div>
+          <div class="settings-hint">Nucleus sampling. 1.0 = consider all tokens. Lower = more focused.</div>
+        </div>
+      </div>
+
+      <div class="settings-actions">
+        <button class="btn btn-primary" id="save-settings-btn">💾 Save Settings</button>
+        <span class="settings-status" id="settings-status"></span>
+      </div>
+    </div>
+
+    <!-- ── Upload Panel ── -->
+    <section class="card" id="upload-panel">
+      <div class="card-header">
+        <span>📄</span> Upload Documents
+      </div>
+      <div class="card-body">
+        <div id="upload-zone" role="button" tabindex="0" aria-label="Drop files here or click to browse">
+          <div class="upload-icon">📁</div>
+          <div class="upload-title">Drag &amp; drop files here</div>
+          <div class="upload-hint">or click to browse &mdash; accepts .pdf and .txt files</div>
+        </div>
+        <input type="file" id="file-input" multiple accept=".pdf,.txt">
+
+        <div class="upload-actions">
+          <button class="btn btn-primary" id="upload-btn" disabled>
+            ⬆️ Upload Files
+          </button>
+          <span id="upload-status" class="text-sm text-muted"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── File List ── -->
+    <section class="card" id="file-list-panel">
+      <div class="card-header">
+        <span>📋</span> Uploaded Files
+      </div>
+      <div class="card-body">
+        <ul id="file-list"></ul>
+      </div>
+    </section>
+
+    <!-- ── Controls ── -->
+    <section class="card">
+      <div class="card-body">
+        <div class="controls-row">
+          <button class="btn btn-success" id="start-btn" disabled>
+            ▶️ Start Analysis
+          </button>
+          <button class="btn btn-outline" id="download-btn">
+            ⬇️ Download Results
+          </button>
+          <div class="status-bar" style="flex:1">
+            <span id="status-text">Ready &mdash; upload documents to begin.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Pipeline View ── -->
+    <section class="card">
+      <div class="card-header">
+        <span>⚙️</span> Pipeline Stages
+      </div>
+      <div class="card-body">
+        <div id="pipeline-view"></div>
+      </div>
+    </section>
+
+    <!-- ── Summary Panel ── -->
+    <section class="card" id="summary-panel">
+      <div class="card-header">
+        <span>📊</span> Analysis Summary
+      </div>
+      <div class="card-body">
+        <div id="summary-content"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ App JavaScript ═══ -->
+  <script src="app.js?v=4"></script>
+
+</body>
+</html>
