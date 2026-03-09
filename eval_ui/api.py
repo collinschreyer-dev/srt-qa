@@ -513,6 +513,35 @@ async def download_results(run_id: str):
 
 
 # ---------------------------------------------------------------------------
+# Example data endpoints
+# ---------------------------------------------------------------------------
+
+EXAMPLES_DIR = Path(__file__).parent.parent / "data" / "examples"
+
+
+@app.get("/api/examples")
+async def list_examples():
+    """Return the list of available pre-computed examples."""
+    index_path = EXAMPLES_DIR / "examples_index.json"
+    if not index_path.exists():
+        return []
+    with open(index_path, "r") as f:
+        return json.load(f)
+
+
+@app.get("/api/examples/{key}")
+async def get_example(key: str):
+    """Return the full pre-computed pipeline results for a given example."""
+    # Sanitise key to prevent path traversal
+    safe_key = "".join(c for c in key if c.isalnum() or c == "_")
+    example_path = EXAMPLES_DIR / f"example_{safe_key}.json"
+    if not example_path.exists():
+        raise HTTPException(status_code=404, detail=f"Example '{key}' not found")
+    with open(example_path, "r") as f:
+        return json.load(f)
+
+
+# ---------------------------------------------------------------------------
 # Mount static files last so API routes take precedence
 # ---------------------------------------------------------------------------
 

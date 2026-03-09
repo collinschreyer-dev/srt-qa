@@ -1,0 +1,17 @@
+[
+  {
+    "key": "compliant",
+    "label": "\u2705 Compliant \u2014 Web Portal Modernization",
+    "description": "A GSA solicitation for an Enterprise Web Portal that includes comprehensive Section 508 compliance requirements, WCAG 2.1 AA conformance, VPAT documentation, and accessibility testing mandates."
+  },
+  {
+    "key": "noncompliant",
+    "label": "\u274c Non-Compliant \u2014 Battlefield Intelligence Dashboard",
+    "description": "A DoD solicitation for a web-based intelligence dashboard with clear ICT deliverables (web app, mobile app, video feeds, PDF reports) but completely missing Section 508 accessibility requirements."
+  },
+  {
+    "key": "not_applicable",
+    "label": "\u2b1c Not Applicable \u2014 Levee Reinforcement Construction",
+    "description": "A USACE civil engineering solicitation for physical levee construction with no information and communication technology (ICT) components \u2014 Section 508 does not apply."
+  }
+]

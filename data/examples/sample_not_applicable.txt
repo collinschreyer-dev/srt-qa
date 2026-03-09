@@ -1,0 +1,60 @@
+SOLICITATION NUMBER: USACE-2025-CON-7231
+TITLE: Levee Reinforcement and Flood Control – Mississippi River Basin
+AGENCY: U.S. Army Corps of Engineers
+DATE ISSUED: January 20, 2025
+
+SECTION 1 – PURPOSE AND SCOPE
+
+The U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.
+
+This project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.
+
+SECTION 2 – WORK REQUIREMENTS
+
+2.1 Earthwork and Grading
+  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material
+  (b) Placement and compaction of 60,000 cubic yards of engineered fill material
+  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145
+  (d) Topsoil placement and seeding for erosion control on completed sections
+
+2.2 Concrete Construction
+  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)
+  (b) Concrete cap installation on existing steel sheet pile sections
+  (c) Expansion joint installation per USACE EM 1110-2-2104
+
+2.3 Steel Sheet Pile Installation
+  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation
+  (b) Welded steel connections at intersections and transitions
+  (c) Cathodic protection system installation per USACE standards
+
+2.4 Erosion Control
+  (a) Riprap placement along riverside slopes (Class 30 stone)
+  (b) Geotextile fabric underlayment
+  (c) Articulated concrete mat installation in high-velocity zones
+
+SECTION 3 – SAFETY REQUIREMENTS
+
+3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).
+3.2 All personnel shall complete OSHA 30-hour construction safety training.
+3.3 Daily safety briefings and weekly toolbox talks are required.
+
+SECTION 4 – ENVIRONMENTAL COMPLIANCE
+
+4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.
+4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).
+4.3 Work within designated wetland areas requires environmental monitor presence.
+4.4 All activities shall comply with the Endangered Species Act consultation requirements.
+
+SECTION 5 – EVALUATION CRITERIA
+
+5.1 Technical Approach for Levee Construction (35%)
+5.2 Past Performance on Similar USACE or Civil Works Projects (30%)
+5.3 Safety Record and Safety Plan (20%)
+5.4 Price (15%)
+
+SECTION 6 – APPLICABLE CLAUSES
+
+FAR 52.236-2 – Differing Site Conditions
+FAR 52.236-3 – Site Investigation and Conditions Affecting the Work
+FAR 52.236-5 – Material and Workmanship
+FAR 52.236-13 – Accident Prevention

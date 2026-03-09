@@ -1,0 +1,50 @@
+SOLICITATION NUMBER: DOD-2025-IT-4892
+TITLE: Battlefield Intelligence Dashboard Development
+AGENCY: Department of Defense – Defense Intelligence Agency
+DATE ISSUED: February 15, 2025
+
+SECTION 1 – PURPOSE AND SCOPE
+
+The Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.
+
+The system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.
+
+SECTION 2 – TECHNICAL REQUIREMENTS
+
+2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:
+  (a) Interactive geospatial mapping with layered intelligence overlays
+  (b) Real-time data ingestion pipeline from 12+ intelligence feeds
+  (c) Custom charting and graphing components for trend analysis
+  (d) Video feed integration from drone and satellite sources
+  (e) PDF report generation with embedded charts and maps
+  (f) Mobile companion application for field commanders (iOS/Android)
+
+2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.
+
+2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.
+
+SECTION 3 – SECURITY REQUIREMENTS
+
+3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.
+3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.
+3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.
+
+SECTION 4 – DELIVERY AND MILESTONES
+
+4.1 Phase 1 – Requirements and Design (60 days)
+4.2 Phase 2 – Core Development (180 days)
+4.3 Phase 3 – Testing and ATO (90 days)
+4.4 Phase 4 – Deployment and Training (30 days)
+
+SECTION 5 – EVALUATION CRITERIA
+
+5.1 Technical Approach and Architecture (40%)
+5.2 Past Performance on Similar DoD Systems (30%)
+5.3 Key Personnel Qualifications (15%)
+5.4 Price (15%)
+
+SECTION 6 – APPLICABLE CLAUSES
+
+FAR 52.204-21 – Basic Safeguarding of Covered Contractor Information Systems
+DFARS 252.204-7012 – Safeguarding Covered Defense Information
+FAR 52.212-4 – Contract Terms and Conditions—Commercial Products and Commercial Services

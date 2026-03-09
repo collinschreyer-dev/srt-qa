@@ -1,0 +1,1056 @@
+{
+  "key": "not_applicable",
+  "label": "\u2b1c Not Applicable \u2014 Levee Reinforcement Construction",
+  "description": "A USACE civil engineering solicitation for physical levee construction with no information and communication technology (ICT) components \u2014 Section 508 does not apply.",
+  "solicitation_id": "86a21155-9cc5-473a-bd33-f803d08a711e",
+  "run_id": "f6759163-e718-4f35-906e-b08922dc1c47",
+  "events": [
+    {
+      "stage": "document_loading",
+      "status": "in_progress",
+      "file": "sample_not_applicable.txt",
+      "result": null,
+      "llm_interaction": null,
+      "error": null
+    },
+    {
+      "stage": "document_loading",
+      "status": "complete",
+      "file": "sample_not_applicable.txt",
+      "result": {
+        "text_length": 2824,
+        "metadata": {
+          "file_name": "sample_not_applicable.txt",
+          "file_size_mb": 0.0,
+          "creation_date": "2026-03-09",
+          "modification_date": "2026-03-09",
+          "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_86a21155-9cc5-473a-bd33-f803d08a711e_4_ckzoqg/sample_not_applicable.txt"
+        },
+        "full_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n"
+      },
+      "llm_interaction": null,
+      "error": null
+    },
+    {
+      "stage": "pipeline_processing",
+      "status": "in_progress",
+      "file": "sample_not_applicable.txt",
+      "result": null,
+      "llm_interaction": null,
+      "error": null
+    },
+    {
+      "stage": "applicability_analysis",
+      "status": "complete",
+      "file": "sample_not_applicable.txt",
+      "result": {
+        "is_508_applicable": true,
+        "confidence_score": 8,
+        "key_eit_indicators": [
+          "embedded software",
+          "digital interfaces",
+          "user-facing technology"
+        ],
+        "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+        "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+        "is_physical_only": false,
+        "has_explicit_508_mention": false,
+        "alternative_accessibility_regs": [],
+        "is_cots_product": false,
+        "website_source_indicators": [
+          "SAM"
+        ],
+        "false_positive_flags": [
+          "admin_format_reference",
+          "kaspersky_clause"
+        ],
+        "procurement_context": "This is a general federal procurement for a civil works construction project, which may include some EIT components.",
+        "ict_complexity": "Medium"
+      },
+      "llm_interaction": {
+        "stage": "applicability_analysis",
+        "method": "assess_508_applicability",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "\nYou are an expert federal solicitation analyst with enhanced Section 508 compliance expertise. \n\n**PRIMARY TASK**: Determine whether the **actual product or service being procured** (not the submission process) is subject to Section 508 accessibility requirements.\n\n**ENHANCED ANALYSIS FRAMEWORK**:\n\n\u274c **COMPLETELY IGNORE (False Positives)**:\n- Quote submission formats (Word, Excel, PDF, submission portals)\n- Administrative submission requirements and deadlines\n- Contract vehicles, CLINs, evaluation factors, generic FAR clauses\n- Kaspersky prohibition clauses (FAR 52.204-19) - these are security, not accessibility\n- Standard contract boilerplate language\n\n\u2705 **FOCUS ON (True Indicators)**:\n- The actual item/service being purchased (software, hardware, training, systems)\n- Whether it includes Electronic & Information Technology (EIT) used by people\n- Digital interfaces, embedded software, or user-facing technology\n- Web portals, applications, databases, or interactive systems\n- Training or services related to accessible technology\n\n**ENHANCED CONTEXT AWARENESS**:\n- **DIBBS procurements**: Often Navy parts/components - assess if they have digital interfaces\n- **NECO procurements**: Standard forms - typically not subject to 508\n- **SAM procurements**: General federal - apply standard 508 analysis\n- **COTS products**: Commercial items may have different compliance expectations\n\n**SPECIAL CONSIDERATIONS**:\n- Simple peripheral devices (headsets, keyboards, mice) with NO embedded digital interface = NOT subject to 508\n- Hardware WITH embedded software/displays/menus = MAY be subject to 508\n- Any web-based system, software application, or digital platform = LIKELY subject to 508\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 DOCUMENT (truncated to 15 kB) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nSOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n**OUTPUT FORMAT**: Return ONLY this JSON schema with enhanced fields:\n\n{\n  \"is_508_applicable\": true/false,\n  \"confidence_score\": 1-10,\n  \"key_eit_indicators\": [\"specific technology keywords found\"],\n  \"applicability_explanation\": \"2-3 sentences explaining decision (NO mention of submission formats)\",\n  \"accessibility_considerations\": \"Specific accessibility features needed or 'None' if not applicable\",\n  \"is_physical_only\": true/false,\n  \"has_explicit_508_mention\": true/false,\n  \"alternative_accessibility_regs\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"is_cots_product\": true/false,\n  \"website_source_indicators\": [\"DIBBS\", \"NECO\", \"SAM\", \"PIEE\", \"Unknown\"],\n  \"false_positive_flags\": [\"admin_format_reference\", \"kaspersky_clause\", etc.],\n  \"procurement_context\": \"Brief context about type of procurement\",\n  \"ict_complexity\": \"Simple/Medium/Complex\"\n}\n",
+        "raw_response": "{\"is_508_applicable\": true, \"confidence_score\": 8, \"key_eit_indicators\": [\"embedded software\", \"digital interfaces\", \"user-facing technology\"], \"applicability_explanation\": \"The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.\", \"accessibility_considerations\": \"Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.\", \"is_physical_only\": false, \"has_explicit_508_mention\": false, \"alternative_accessibility_regs\": [], \"is_cots_product\": false, \"website_source_indicators\": [\"SAM\"], \"false_positive_flags\": [\"admin_format_reference\", \"kaspersky_clause\"], \"procurement_context\": \"This is a general federal procurement for a civil works construction project, which may include some EIT components.\", \"ict_complexity\": \"Medium\"}",
+        "parsed_result": {
+          "is_508_applicable": true,
+          "confidence_score": 8,
+          "key_eit_indicators": [
+            "embedded software",
+            "digital interfaces",
+            "user-facing technology"
+          ],
+          "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+          "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+          "is_physical_only": false,
+          "has_explicit_508_mention": false,
+          "alternative_accessibility_regs": [],
+          "is_cots_product": false,
+          "website_source_indicators": [
+            "SAM"
+          ],
+          "false_positive_flags": [
+            "admin_format_reference",
+            "kaspersky_clause"
+          ],
+          "procurement_context": "This is a general federal procurement for a civil works construction project, which may include some EIT components.",
+          "ict_complexity": "Medium"
+        },
+        "input_text_length": 2824,
+        "latency_ms": 3773.1881141662598
+      },
+      "error": null
+    },
+    {
+      "stage": "ict_analysis",
+      "status": "complete",
+      "file": "sample_not_applicable.txt",
+      "result": {
+        "ict_types": {
+          "ICT Products": true,
+          "ICT Services": false,
+          "Electronic Content": false,
+          "Software": true,
+          "Hardware": true,
+          "Support Documentation & Services": true
+        },
+        "ict_confidence_scores": {
+          "ICT Products": 0.8,
+          "ICT Services": 0.2,
+          "Electronic Content": 0.3,
+          "Software": 0.7,
+          "Hardware": 0.9,
+          "Support Documentation & Services": 0.6
+        },
+        "exemptions": {
+          "National Security Exemption": false,
+          "Undue Burden Exemption": false,
+          "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+          "Fundamental Alteration Exception": false,
+          "Federal Contracts Exception": true
+        },
+        "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+        "procurement_context": "USACE",
+        "is_likely_non_ict": false,
+        "ict_complexity": "Medium",
+        "accessibility_risk_level": "Medium",
+        "false_trigger_detected": false,
+        "false_trigger_types": [],
+        "cots_indicators": [],
+        "hardware_components": [
+          "Steel sheet piles",
+          "Concrete",
+          "Riprap and geotextile fabric",
+          "Articulated concrete mats"
+        ],
+        "software_components": [
+          "Design software",
+          "Monitoring and control systems"
+        ],
+        "user_interface_requirements": [
+          "Operator interfaces for monitoring and control systems"
+        ],
+        "navy_parts_indicators": false,
+        "recommended_508_applicability": true
+      },
+      "llm_interaction": {
+        "stage": "ict_analysis",
+        "method": "analyze_ict_types",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "You are an expert in Section 508 compliance analysis. Perform an enhanced analysis of ICT types and context for the following solicitation.\n\n**ICT TYPES TO EVALUATE**:\n- ICT Products\n- ICT Services\n- Electronic Content\n- Software\n- Hardware\n- Support Documentation & Services\n\n**EXEMPTIONS TO CONSIDER**:\n- National Security Exemption\n- Undue Burden Exemption\n- ICT Functions in Maintenance and Monitoring Spaces Exception\n- Fundamental Alteration Exception\n- Federal Contracts Exception\n\n**ENHANCED CONTEXT ANALYSIS**:\n1. **Procurement source assessment**:\n   - DIBBS: Often Navy parts/components, may not require ICT compliance\n   - NECO: Standard forms, typically non-ICT\n   - SAM: General federal procurements\n2. **ICT vs. Non-ICT distinction**:\n   - True ICT systems: software, websites, digital interfaces, databases\n   - Physical items with incidental software: may or may not be ICT\n   - Simple hardware devices: typically not ICT unless they have user interfaces\n3. **COTS product considerations**:\n   - Commercial products have different compliance expectations\n   - Vendor responsibility vs. government configuration\n4. **False trigger filtering**:\n   - Kaspersky prohibition clauses (security, not ICT procurement)\n   - Administrative software references (submission tools, not procured items)\n\n**SOLICITATION TEXT**:\nSOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n\n\n**ANALYSIS TASK**:\n1. For each ICT Type, determine applicability with confidence scoring\n2. Identify any applicable exemptions with reasoning\n3. Assess procurement context and source implications\n4. Evaluate ICT complexity and accessibility risk level\n5. Detect false triggers and provide filtering recommendations\n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced ICT analysis:\n{\n  \"ict_types\": { \"ICT Products\": boolean, \"ICT Services\": boolean, \"Electronic Content\": boolean, \"Software\": boolean, \"Hardware\": boolean, \"Support Documentation & Services\": boolean },\n  \"ict_confidence_scores\": { \"ICT Products\": float, \"ICT Services\": float, \"Electronic Content\": float, \"Software\": float, \"Hardware\": float, \"Support Documentation & Services\": float },\n  \"exemptions\": { \"National Security Exemption\": boolean, \"Undue Burden Exemption\": boolean, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": boolean, \"Fundamental Alteration Exception\": boolean, \"Federal Contracts Exception\": boolean },\n  \"explanation\": \"Comprehensive 3-5 sentence explanation of ICT assessment\",\n  \"procurement_context\": \"DIBBS/NECO/SAM/PIEE/Unknown\",\n  \"is_likely_non_ict\": boolean,\n  \"ict_complexity\": \"Simple/Medium/Complex\",\n  \"accessibility_risk_level\": \"Low/Medium/High\",\n  \"false_trigger_detected\": boolean,\n  \"false_trigger_types\": [\"kaspersky\", \"admin_software\", etc.],\n  \"cots_indicators\": [\"phrases indicating COTS products\"],\n  \"hardware_components\": [\"list of hardware items identified\"],\n  \"software_components\": [\"list of software items identified\"],\n  \"user_interface_requirements\": [\"interface requirements found\"],\n  \"navy_parts_indicators\": boolean,\n  \"recommended_508_applicability\": boolean\n}\n",
+        "raw_response": "{\"ict_types\": {\"ICT Products\": true, \"ICT Services\": false, \"Electronic Content\": false, \"Software\": true, \"Hardware\": true, \"Support Documentation & Services\": true}, \"ict_confidence_scores\": {\"ICT Products\": 0.8, \"ICT Services\": 0.2, \"Electronic Content\": 0.3, \"Software\": 0.7, \"Hardware\": 0.9, \"Support Documentation & Services\": 0.6}, \"exemptions\": {\"National Security Exemption\": false, \"Undue Burden Exemption\": false, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": false, \"Fundamental Alteration Exception\": false, \"Federal Contracts Exception\": true}, \"explanation\": \"The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.\", \"procurement_context\": \"USACE\", \"is_likely_non_ict\": false, \"ict_complexity\": \"Medium\", \"accessibility_risk_level\": \"Medium\", \"false_trigger_detected\": false, \"false_trigger_types\": [], \"cots_indicators\": [], \"hardware_components\": [\"Steel sheet piles\", \"Concrete\", \"Riprap and geotextile fabric\", \"Articulated concrete mats\"], \"software_components\": [\"Design software\", \"Monitoring and control systems\"], \"user_interface_requirements\": [\"Operator interfaces for monitoring and control systems\"], \"navy_parts_indicators\": false, \"recommended_508_applicability\": true}",
+        "parsed_result": {
+          "ict_types": {
+            "ICT Products": true,
+            "ICT Services": false,
+            "Electronic Content": false,
+            "Software": true,
+            "Hardware": true,
+            "Support Documentation & Services": true
+          },
+          "ict_confidence_scores": {
+            "ICT Products": 0.8,
+            "ICT Services": 0.2,
+            "Electronic Content": 0.3,
+            "Software": 0.7,
+            "Hardware": 0.9,
+            "Support Documentation & Services": 0.6
+          },
+          "exemptions": {
+            "National Security Exemption": false,
+            "Undue Burden Exemption": false,
+            "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+            "Fundamental Alteration Exception": false,
+            "Federal Contracts Exception": true
+          },
+          "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+          "procurement_context": "USACE",
+          "is_likely_non_ict": false,
+          "ict_complexity": "Medium",
+          "accessibility_risk_level": "Medium",
+          "false_trigger_detected": false,
+          "false_trigger_types": [],
+          "cots_indicators": [],
+          "hardware_components": [
+            "Steel sheet piles",
+            "Concrete",
+            "Riprap and geotextile fabric",
+            "Articulated concrete mats"
+          ],
+          "software_components": [
+            "Design software",
+            "Monitoring and control systems"
+          ],
+          "user_interface_requirements": [
+            "Operator interfaces for monitoring and control systems"
+          ],
+          "navy_parts_indicators": false,
+          "recommended_508_applicability": true
+        },
+        "input_text_length": 2824,
+        "latency_ms": 4966.559886932373
+      },
+      "error": null
+    },
+    {
+      "stage": "compliance_analysis",
+      "status": "complete",
+      "file": "sample_not_applicable.txt",
+      "result": {
+        "is_discussing_508": true,
+        "compliance_explanation": "The solicitation includes several ICT-related components such as hardware, software, and support documentation, indicating that Section 508 applies. However, the pipeline analysis did not find any meaningful matches to specific Section 508 requirements, and there is no explicit mention of Section 508 in the document. Without clear accessibility language, the solicitation does not appear to adequately address Section 508 compliance.",
+        "match_strength": 3,
+        "specific_requirements": [],
+        "has_explicit_mention": false,
+        "alternative_regs_found": [],
+        "false_positive_indicators": [
+          "FAR 52.204-19 (Kaspersky prohibition)",
+          "Administrative submission requirements"
+        ],
+        "procurement_context": "SAM",
+        "is_cots_related": false,
+        "vendor_responsibilities": [],
+        "accessibility_standards_mentioned": [],
+        "recommended_actions": "The solicitation should be updated to include clear and specific language addressing the accessibility requirements for the ICT components being procured, such as referencing the applicable Section 508 standards.",
+        "quality_indicators": "low"
+      },
+      "llm_interaction": {
+        "stage": "compliance_analysis",
+        "method": "analyze_508_compliance",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "You are an expert Section 508 compliance analyst making a FINAL determination.\n\nYou are the last step in an automated analysis pipeline. The previous steps have already:\n1. Assessed whether Section 508 applies to this solicitation\n2. Identified what types of ICT are involved\n3. Used RAG to find sections of the document that match known 508 standards\n4. Had an AI explain and validate each match\n\nBelow is the complete evidence gathered by the pipeline. Use ALL of this evidence to make your final compliance determination.\n\n**IMPORTANT**: A solicitation is COMPLIANT if it includes appropriate Section 508 / accessibility language for the ICT being procured. Do NOT judge the document's own formatting \u2014 judge whether the solicitation CONTENT adequately addresses accessibility.\n\n**FALSE POSITIVE FILTERING**:\n- FAR 52.204-19 (Kaspersky prohibition) is NOT accessibility related\n- Administrative submission requirements are NOT accessibility\n- Focus on substantive accessibility requirements\n\n=== PIPELINE EVIDENCE SUMMARY ===\n\n--- Step 1: Applicability Assessment ---\n508 Applicable: True\nConfidence: 8\nHas explicit 508 mention: False\nExplanation: N/A\n\n--- Step 2: ICT Types Detected ---\n{\n  \"ICT Products\": true,\n  \"ICT Services\": false,\n  \"Electronic Content\": false,\n  \"Software\": true,\n  \"Hardware\": true,\n  \"Support Documentation & Services\": true\n}\nICT Explanation: The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.\n\n--- Step 3: RAG Matches Against 508 Standards ---\nTotal matches found: 0\nMeaningful matches: 0\nMatch strength: Low\nExplicit 508 mentions: 0\n\n--- Meaningful Match Details ---\nNo meaningful matches found.\n\n--- Document Context ---\nWebsite source: SAM\nCOTS product: False\nAlternative accessibility regs: []\nFalse positives filtered: []\n\n\n**SECTION 508 STANDARD (for reference)**:\n5790 Federal Register / Vol. 82, No. 11 / Wednesday, January 18, 2017 / Rules and Regulations ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD 36 CFR Parts 1193 and 1194 RIN 3014\u2013AA37 Information and Communication Technology (ICT) Standards and Guidelines AGENCY: Architectural and Transportation Barriers Compliance Board. ACTION: Final rule. SUMMARY: We, the Architectural and Transportation Barriers Compliance Board (Access Board or Board), are revising and updating, in a single rulemaking, our standards for electronic and information technology developed, procured, maintained, or used by Federal agencies covered by section 508 of the Rehabilitation Act of 1973, as well as our guidelines for telecommunications equipment and customer premises equipment covered by Section 255 of the Communications Act of 1934. The revisions and updates to the section 508-based standards and section 255-based guidelines are intended to ensure that information and communication technology covered by the respective statutes is accessible to and usable by individuals with disabilities. DATES: This final rule is effective March 20, 2017. However, compliance with the section 508-based standards is not required until January 18, 2018. Compliance with the section 255-based guidelines is not required until the guidelines are adopted by the Federal Communications Commission. The incorporation by reference of certain publications listed in the final rule is approved by the Director of the Federal Register as of March 20, 2017. FOR FURTHER INFORMATION CONTACT: Timothy Creagan, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130016 (voice) or (202) 272\u20130074 (TTY). Or Bruce Bailey, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130024 (voice) or (202) 272\u20130070 (TTY) Email addresses: 508@access-board.gov. SUPPLEMENTARY INFORMATION: I. Executive Summary A. Purpose and Legal Authority In this final rule, the Access Board is updating its existing Electronic and Information Technology Accessibility Standards under section 508 of the Rehabilitation Act of 1973, (\u2018\u2018508 Standards\u2019\u2019), as well as our Telecommunications Act Accessibility Guidelines under Section 255 of the Communications Act of 1934 (\u2018\u2018255 Guidelines\u2019\u2019). Given the passage of nearly two decades since their issuance, the existing 508 Standards and 255 Guidelines are in need of a \u2018\u2018refresh\u2019\u2019 in several important respects. This final rule is intended to, among other things, address advances in information and communication technology that have occurred since the guidelines and standards were issued in 1998 and 2000 respectively, harmonize with accessibility standards developed by standards organizations worldwide in recent years, and ensure consistency with the Board\u2019s regulations that have been promulgated since the late 1990s. The Revised 508 Standards and 255 Guidelines support the access needs of individuals with disabilities, \n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced analysis:\n{\n  \"is_discussing_508\": boolean,\n  \"compliance_explanation\": \"Detailed 2-3 sentence explanation referencing pipeline evidence\",\n  \"match_strength\": integer (1-10 rating of specificity and actionability),\n  \"specific_requirements\": [\"list of specific accessibility requirements found\"],\n  \"has_explicit_mention\": boolean,\n  \"alternative_regs_found\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"false_positive_indicators\": [\"kaspersky_clause\", \"admin_language\", etc.],\n  \"procurement_context\": \"DIBBS/NECO/SAM/Unknown\",\n  \"is_cots_related\": boolean,\n  \"vendor_responsibilities\": [\"list of vendor accessibility obligations\"],\n  \"accessibility_standards_mentioned\": [\"WCAG 2.1\", \"Section 508\", etc.],\n  \"recommended_actions\": \"Brief description of needed improvements or confirmation of adequacy\",\n  \"quality_indicators\": [\"high\", \"medium\", \"low\"] assessment\n}\n",
+        "raw_response": "{\"is_discussing_508\": true, \"compliance_explanation\": \"The solicitation includes several ICT-related components such as hardware, software, and support documentation, indicating that Section 508 applies. However, the pipeline analysis did not find any meaningful matches to specific Section 508 requirements, and there is no explicit mention of Section 508 in the document. Without clear accessibility language, the solicitation does not appear to adequately address Section 508 compliance.\", \"match_strength\": 3, \"specific_requirements\": [], \"has_explicit_mention\": false, \"alternative_regs_found\": [], \"false_positive_indicators\": [\"FAR 52.204-19 (Kaspersky prohibition)\", \"Administrative submission requirements\"], \"procurement_context\": \"SAM\", \"is_cots_related\": false, \"vendor_responsibilities\": [], \"accessibility_standards_mentioned\": [], \"recommended_actions\": \"The solicitation should be updated to include clear and specific language addressing the accessibility requirements for the ICT components being procured, such as referencing the applicable Section 508 standards.\", \"quality_indicators\": \"low\"}",
+        "parsed_result": {
+          "is_discussing_508": true,
+          "compliance_explanation": "The solicitation includes several ICT-related components such as hardware, software, and support documentation, indicating that Section 508 applies. However, the pipeline analysis did not find any meaningful matches to specific Section 508 requirements, and there is no explicit mention of Section 508 in the document. Without clear accessibility language, the solicitation does not appear to adequately address Section 508 compliance.",
+          "match_strength": 3,
+          "specific_requirements": [],
+          "has_explicit_mention": false,
+          "alternative_regs_found": [],
+          "false_positive_indicators": [
+            "FAR 52.204-19 (Kaspersky prohibition)",
+            "Administrative submission requirements"
+          ],
+          "procurement_context": "SAM",
+          "is_cots_related": false,
+          "vendor_responsibilities": [],
+          "accessibility_standards_mentioned": [],
+          "recommended_actions": "The solicitation should be updated to include clear and specific language addressing the accessibility requirements for the ICT components being procured, such as referencing the applicable Section 508 standards.",
+          "quality_indicators": "low"
+        },
+        "input_text_length": 1134,
+        "latency_ms": 3252.067804336548
+      },
+      "error": null
+    },
+    {
+      "stage": "recommendations",
+      "status": "complete",
+      "file": "sample_not_applicable.txt",
+      "result": {
+        "items": [
+          "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+          "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+          "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+          "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+          "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+        ]
+      },
+      "llm_interaction": {
+        "stage": "recommendations",
+        "method": "generate_recommendations",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "You are an expert Section 508 compliance analyst providing enhanced, actionable recommendations for a government solicitation based on comprehensive analysis.\n\n**ENHANCED ANALYSIS SUMMARY**:\n- **ICT Types Identified**: ICT Products, Software, Hardware, Support Documentation & Services\n- **Current Compliance Status**: Non-Compliant\n- **Vector Matches Found**: 0 (high-quality: 0)\n- **Explicit Section 508 Mention**: False\n- **Alternative Regulations Found**: None\n- **COTS Product Identified**: False\n- **Procurement Context**: SAM\n- **Average Match Quality**: 0/1.0\n- **False Positives Detected**: False\n\n**ENHANCED RECOMMENDATION FRAMEWORK**:\n1. **Quality-Based Recommendations**:\n   - High quality matches: Focus on maintaining and expanding good practices\n   - Low quality matches: Emphasize specificity and actionable requirements\n   - False positives: Clarify actual accessibility vs. administrative requirements\n\n2. **Context-Specific Guidance**:\n   - **COTS Products**: Vendor responsibility, configuration, testing requirements\n   - **DIBBS/Navy Context**: Operational environment, alternative compliance paths\n   - **Alternative Regulations**: Build upon existing accessibility language\n   - **High-Risk ICT**: Comprehensive testing and validation requirements\n\n3. **Procurement-Specific Considerations**:\n   - Contract language improvements\n   - Vendor deliverable specifications\n   - Evaluation criteria enhancements\n   - Post-award compliance monitoring\n\n**TASK**: Generate 4-6 specific, actionable recommendations tailored to the analysis above. Each recommendation should be:\n- Specific to the identified ICT types and compliance gaps\n- Actionable with clear implementation steps\n- Appropriate for the procurement context and quality level\n- Focused on improving accessibility outcomes\n\n**SPECIAL FOCUS AREAS**:\n- **Quality Improvement**: Focus on specific, measurable accessibility requirements\n\n**OUTPUT FORMAT**: Return ONLY a JSON array of recommendation strings:\n[\"Specific recommendation 1...\", \"Specific recommendation 2...\", ...]\n\nEach recommendation should be 1-2 sentences and directly actionable.",
+        "raw_response": "[\"Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.\", \"Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.\", \"Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.\", \"Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.\", \"Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period.\"]",
+        "parsed_result": {
+          "items": [
+            "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+            "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+            "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+            "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+            "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+          ]
+        },
+        "input_text_length": 325,
+        "latency_ms": 3025.256872177124
+      },
+      "error": null
+    },
+    {
+      "stage": "pipeline_processing",
+      "status": "complete",
+      "file": "sample_not_applicable.txt",
+      "result": {
+        "file_name": "sample_not_applicable.txt",
+        "file_size_mb": 0.0,
+        "creation_date": "2026-03-09",
+        "modification_date": "2026-03-09",
+        "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_86a21155-9cc5-473a-bd33-f803d08a711e_4_ckzoqg/sample_not_applicable.txt",
+        "is_508_applicable": true,
+        "confidence_score": 8,
+        "key_eit_indicators": [
+          "embedded software",
+          "digital interfaces",
+          "user-facing technology"
+        ],
+        "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+        "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+        "is_physical_only": false,
+        "has_explicit_508_mention": false,
+        "alternative_accessibility_regs": [],
+        "is_cots_product": false,
+        "website_source": "SAM",
+        "false_positives_filtered": [],
+        "ict_analysis": {
+          "ict_types": {
+            "ICT Products": true,
+            "ICT Services": false,
+            "Electronic Content": false,
+            "Software": true,
+            "Hardware": true,
+            "Support Documentation & Services": true
+          },
+          "ict_confidence_scores": {
+            "ICT Products": 0.8,
+            "ICT Services": 0.2,
+            "Electronic Content": 0.3,
+            "Software": 0.7,
+            "Hardware": 0.9,
+            "Support Documentation & Services": 0.6
+          },
+          "exemptions": {
+            "National Security Exemption": false,
+            "Undue Burden Exemption": false,
+            "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+            "Fundamental Alteration Exception": false,
+            "Federal Contracts Exception": true
+          },
+          "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+          "procurement_context": "USACE",
+          "is_likely_non_ict": false,
+          "ict_complexity": "Medium",
+          "accessibility_risk_level": "Medium",
+          "false_trigger_detected": false,
+          "false_trigger_types": [],
+          "cots_indicators": [],
+          "hardware_components": [
+            "Steel sheet piles",
+            "Concrete",
+            "Riprap and geotextile fabric",
+            "Articulated concrete mats"
+          ],
+          "software_components": [
+            "Design software",
+            "Monitoring and control systems"
+          ],
+          "user_interface_requirements": [
+            "Operator interfaces for monitoring and control systems"
+          ],
+          "navy_parts_indicators": false,
+          "recommended_508_applicability": true
+        },
+        "ict_explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+        "matches_found": 0,
+        "matches": [],
+        "match_strength": 3,
+        "vector_match_strength": "Low",
+        "key_standards": [],
+        "is_discussing_508": true,
+        "compliance_explanation": "Non-compliant - Insufficient or missing accessibility requirements for EIT procurement",
+        "is_compliant": false,
+        "compliance_details": {
+          "has_explicit_508_mention": false,
+          "has_alternative_regs": false,
+          "alternative_regs_found": [],
+          "is_cots_product": false,
+          "website_source": "SAM",
+          "false_positives_filtered": [],
+          "llm_match_strength": 3,
+          "vector_matches": 0,
+          "is_discussing_accessibility": true,
+          "average_match_quality": 0.0,
+          "high_quality_matches": 0,
+          "has_validated_meaningful_match": false,
+          "meaningful_matches_count": 0,
+          "high_quality_meaningful_matches_count": 0,
+          "explicit_accessibility_matches_count": 0,
+          "compliance_language_matches_count": 0,
+          "applicability_conflict_detected": true,
+          "applicability_resolution_method": "no_matches_detected",
+          "applicability_override_reason": "File-level assessment says applicable but vector matching found no supporting evidence",
+          "compliance_conflict_detected": false,
+          "compliance_resolution_method": "standard_logic",
+          "compliance_decision_reasoning": "Insufficient evidence for compliance: 0 meaningful matches, 0 total matches, avg_quality=0.00, LLM_strength=3, discussing_508=True",
+          "original_is_508_applicable": true,
+          "original_applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements."
+        },
+        "recommendations": [
+          "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+          "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+          "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+          "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+          "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+        ],
+        "file_quality_metrics": {
+          "total_matches": 0,
+          "average_match_quality": 0.0,
+          "high_quality_matches_count": 0,
+          "meaningful_matches_ratio": 0.0,
+          "false_positive_matches_filtered": 0,
+          "explicit_mentions_count": 0,
+          "compliance_language_count": 0,
+          "average_ict_relevance": 0.0
+        },
+        "processing_stats": {
+          "total_chunks_processed": 7,
+          "chunks_filtered_out": 0,
+          "filtering_efficiency_ratio": 1.0,
+          "processing_time_ms": 253,
+          "average_match_quality": 0.0,
+          "high_quality_matches_count": 0,
+          "meaningful_matches_ratio": 0.0
+        },
+        "match_summary_stats": {
+          "total_matches": 0,
+          "quality_distribution": {},
+          "category_distribution": {},
+          "false_positive_analysis": {},
+          "processing_efficiency": {
+            "total_chunks_processed": 7,
+            "chunks_filtered_out": 0,
+            "filtering_efficiency_ratio": 1.0,
+            "average_match_quality": 0.0,
+            "high_quality_matches_count": 0,
+            "meaningful_matches_ratio": 0.0,
+            "processing_time_ms": 253
+          }
+        },
+        "overall_compliance_score": {
+          "overall_score": 0.0,
+          "confidence": "low",
+          "assessment": "no_matches_found"
+        },
+        "full_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n",
+        "filtered_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n"
+      },
+      "llm_interaction": null,
+      "error": null
+    }
+  ],
+  "results": {
+    "run_id": "f6759163-e718-4f35-906e-b08922dc1c47",
+    "solicitation_id": "86a21155-9cc5-473a-bd33-f803d08a711e",
+    "status": "complete",
+    "files": [
+      {
+        "file_name": "sample_not_applicable.txt",
+        "stages": [
+          {
+            "stage": "document_loading",
+            "status": "complete",
+            "result": {
+              "text_length": 2824,
+              "metadata": {
+                "file_name": "sample_not_applicable.txt",
+                "file_size_mb": 0.0,
+                "creation_date": "2026-03-09",
+                "modification_date": "2026-03-09",
+                "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_86a21155-9cc5-473a-bd33-f803d08a711e_4_ckzoqg/sample_not_applicable.txt"
+              },
+              "full_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n"
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "applicability_analysis",
+            "status": "complete",
+            "result": {
+              "is_508_applicable": true,
+              "confidence_score": 8,
+              "key_eit_indicators": [
+                "embedded software",
+                "digital interfaces",
+                "user-facing technology"
+              ],
+              "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+              "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+              "is_physical_only": false,
+              "has_explicit_508_mention": false,
+              "alternative_accessibility_regs": [],
+              "is_cots_product": false,
+              "website_source_indicators": [
+                "SAM"
+              ],
+              "false_positive_flags": [
+                "admin_format_reference",
+                "kaspersky_clause"
+              ],
+              "procurement_context": "This is a general federal procurement for a civil works construction project, which may include some EIT components.",
+              "ict_complexity": "Medium"
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "ict_analysis",
+            "status": "complete",
+            "result": {
+              "ict_types": {
+                "ICT Products": true,
+                "ICT Services": false,
+                "Electronic Content": false,
+                "Software": true,
+                "Hardware": true,
+                "Support Documentation & Services": true
+              },
+              "ict_confidence_scores": {
+                "ICT Products": 0.8,
+                "ICT Services": 0.2,
+                "Electronic Content": 0.3,
+                "Software": 0.7,
+                "Hardware": 0.9,
+                "Support Documentation & Services": 0.6
+              },
+              "exemptions": {
+                "National Security Exemption": false,
+                "Undue Burden Exemption": false,
+                "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+                "Fundamental Alteration Exception": false,
+                "Federal Contracts Exception": true
+              },
+              "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+              "procurement_context": "USACE",
+              "is_likely_non_ict": false,
+              "ict_complexity": "Medium",
+              "accessibility_risk_level": "Medium",
+              "false_trigger_detected": false,
+              "false_trigger_types": [],
+              "cots_indicators": [],
+              "hardware_components": [
+                "Steel sheet piles",
+                "Concrete",
+                "Riprap and geotextile fabric",
+                "Articulated concrete mats"
+              ],
+              "software_components": [
+                "Design software",
+                "Monitoring and control systems"
+              ],
+              "user_interface_requirements": [
+                "Operator interfaces for monitoring and control systems"
+              ],
+              "navy_parts_indicators": false,
+              "recommended_508_applicability": true
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "compliance_analysis",
+            "status": "complete",
+            "result": {
+              "is_discussing_508": true,
+              "compliance_explanation": "The solicitation includes several ICT-related components such as hardware, software, and support documentation, indicating that Section 508 applies. However, the pipeline analysis did not find any meaningful matches to specific Section 508 requirements, and there is no explicit mention of Section 508 in the document. Without clear accessibility language, the solicitation does not appear to adequately address Section 508 compliance.",
+              "match_strength": 3,
+              "specific_requirements": [],
+              "has_explicit_mention": false,
+              "alternative_regs_found": [],
+              "false_positive_indicators": [
+                "FAR 52.204-19 (Kaspersky prohibition)",
+                "Administrative submission requirements"
+              ],
+              "procurement_context": "SAM",
+              "is_cots_related": false,
+              "vendor_responsibilities": [],
+              "accessibility_standards_mentioned": [],
+              "recommended_actions": "The solicitation should be updated to include clear and specific language addressing the accessibility requirements for the ICT components being procured, such as referencing the applicable Section 508 standards.",
+              "quality_indicators": "low"
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "recommendations",
+            "status": "complete",
+            "result": {
+              "items": [
+                "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+                "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+                "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+                "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+                "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+              ]
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "pipeline_processing",
+            "status": "complete",
+            "result": {
+              "file_name": "sample_not_applicable.txt",
+              "file_size_mb": 0.0,
+              "creation_date": "2026-03-09",
+              "modification_date": "2026-03-09",
+              "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_86a21155-9cc5-473a-bd33-f803d08a711e_4_ckzoqg/sample_not_applicable.txt",
+              "is_508_applicable": true,
+              "confidence_score": 8,
+              "key_eit_indicators": [
+                "embedded software",
+                "digital interfaces",
+                "user-facing technology"
+              ],
+              "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+              "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+              "is_physical_only": false,
+              "has_explicit_508_mention": false,
+              "alternative_accessibility_regs": [],
+              "is_cots_product": false,
+              "website_source": "SAM",
+              "false_positives_filtered": [],
+              "ict_analysis": {
+                "ict_types": {
+                  "ICT Products": true,
+                  "ICT Services": false,
+                  "Electronic Content": false,
+                  "Software": true,
+                  "Hardware": true,
+                  "Support Documentation & Services": true
+                },
+                "ict_confidence_scores": {
+                  "ICT Products": 0.8,
+                  "ICT Services": 0.2,
+                  "Electronic Content": 0.3,
+                  "Software": 0.7,
+                  "Hardware": 0.9,
+                  "Support Documentation & Services": 0.6
+                },
+                "exemptions": {
+                  "National Security Exemption": false,
+                  "Undue Burden Exemption": false,
+                  "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+                  "Fundamental Alteration Exception": false,
+                  "Federal Contracts Exception": true
+                },
+                "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+                "procurement_context": "USACE",
+                "is_likely_non_ict": false,
+                "ict_complexity": "Medium",
+                "accessibility_risk_level": "Medium",
+                "false_trigger_detected": false,
+                "false_trigger_types": [],
+                "cots_indicators": [],
+                "hardware_components": [
+                  "Steel sheet piles",
+                  "Concrete",
+                  "Riprap and geotextile fabric",
+                  "Articulated concrete mats"
+                ],
+                "software_components": [
+                  "Design software",
+                  "Monitoring and control systems"
+                ],
+                "user_interface_requirements": [
+                  "Operator interfaces for monitoring and control systems"
+                ],
+                "navy_parts_indicators": false,
+                "recommended_508_applicability": true
+              },
+              "ict_explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+              "matches_found": 0,
+              "matches": [],
+              "match_strength": 3,
+              "vector_match_strength": "Low",
+              "key_standards": [],
+              "is_discussing_508": true,
+              "compliance_explanation": "Non-compliant - Insufficient or missing accessibility requirements for EIT procurement",
+              "is_compliant": false,
+              "compliance_details": {
+                "has_explicit_508_mention": false,
+                "has_alternative_regs": false,
+                "alternative_regs_found": [],
+                "is_cots_product": false,
+                "website_source": "SAM",
+                "false_positives_filtered": [],
+                "llm_match_strength": 3,
+                "vector_matches": 0,
+                "is_discussing_accessibility": true,
+                "average_match_quality": 0.0,
+                "high_quality_matches": 0,
+                "has_validated_meaningful_match": false,
+                "meaningful_matches_count": 0,
+                "high_quality_meaningful_matches_count": 0,
+                "explicit_accessibility_matches_count": 0,
+                "compliance_language_matches_count": 0,
+                "applicability_conflict_detected": true,
+                "applicability_resolution_method": "no_matches_detected",
+                "applicability_override_reason": "File-level assessment says applicable but vector matching found no supporting evidence",
+                "compliance_conflict_detected": false,
+                "compliance_resolution_method": "standard_logic",
+                "compliance_decision_reasoning": "Insufficient evidence for compliance: 0 meaningful matches, 0 total matches, avg_quality=0.00, LLM_strength=3, discussing_508=True",
+                "original_is_508_applicable": true,
+                "original_applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements."
+              },
+              "recommendations": [
+                "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+                "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+                "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+                "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+                "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+              ],
+              "file_quality_metrics": {
+                "total_matches": 0,
+                "average_match_quality": 0.0,
+                "high_quality_matches_count": 0,
+                "meaningful_matches_ratio": 0.0,
+                "false_positive_matches_filtered": 0,
+                "explicit_mentions_count": 0,
+                "compliance_language_count": 0,
+                "average_ict_relevance": 0.0
+              },
+              "processing_stats": {
+                "total_chunks_processed": 7,
+                "chunks_filtered_out": 0,
+                "filtering_efficiency_ratio": 1.0,
+                "processing_time_ms": 253,
+                "average_match_quality": 0.0,
+                "high_quality_matches_count": 0,
+                "meaningful_matches_ratio": 0.0
+              },
+              "match_summary_stats": {
+                "total_matches": 0,
+                "quality_distribution": {},
+                "category_distribution": {},
+                "false_positive_analysis": {},
+                "processing_efficiency": {
+                  "total_chunks_processed": 7,
+                  "chunks_filtered_out": 0,
+                  "filtering_efficiency_ratio": 1.0,
+                  "average_match_quality": 0.0,
+                  "high_quality_matches_count": 0,
+                  "meaningful_matches_ratio": 0.0,
+                  "processing_time_ms": 253
+                }
+              },
+              "overall_compliance_score": {
+                "overall_score": 0.0,
+                "confidence": "low",
+                "assessment": "no_matches_found"
+              },
+              "full_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n",
+              "filtered_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n"
+            },
+            "duration_ms": 0.0
+          }
+        ],
+        "final_result": {
+          "file_name": "sample_not_applicable.txt",
+          "file_size_mb": 0.0,
+          "creation_date": "2026-03-09",
+          "modification_date": "2026-03-09",
+          "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_86a21155-9cc5-473a-bd33-f803d08a711e_4_ckzoqg/sample_not_applicable.txt",
+          "is_508_applicable": true,
+          "confidence_score": 8,
+          "key_eit_indicators": [
+            "embedded software",
+            "digital interfaces",
+            "user-facing technology"
+          ],
+          "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+          "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+          "is_physical_only": false,
+          "has_explicit_508_mention": false,
+          "alternative_accessibility_regs": [],
+          "is_cots_product": false,
+          "website_source": "SAM",
+          "false_positives_filtered": [],
+          "ict_analysis": {
+            "ict_types": {
+              "ICT Products": true,
+              "ICT Services": false,
+              "Electronic Content": false,
+              "Software": true,
+              "Hardware": true,
+              "Support Documentation & Services": true
+            },
+            "ict_confidence_scores": {
+              "ICT Products": 0.8,
+              "ICT Services": 0.2,
+              "Electronic Content": 0.3,
+              "Software": 0.7,
+              "Hardware": 0.9,
+              "Support Documentation & Services": 0.6
+            },
+            "exemptions": {
+              "National Security Exemption": false,
+              "Undue Burden Exemption": false,
+              "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+              "Fundamental Alteration Exception": false,
+              "Federal Contracts Exception": true
+            },
+            "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+            "procurement_context": "USACE",
+            "is_likely_non_ict": false,
+            "ict_complexity": "Medium",
+            "accessibility_risk_level": "Medium",
+            "false_trigger_detected": false,
+            "false_trigger_types": [],
+            "cots_indicators": [],
+            "hardware_components": [
+              "Steel sheet piles",
+              "Concrete",
+              "Riprap and geotextile fabric",
+              "Articulated concrete mats"
+            ],
+            "software_components": [
+              "Design software",
+              "Monitoring and control systems"
+            ],
+            "user_interface_requirements": [
+              "Operator interfaces for monitoring and control systems"
+            ],
+            "navy_parts_indicators": false,
+            "recommended_508_applicability": true
+          },
+          "ict_explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+          "matches_found": 0,
+          "matches": [],
+          "match_strength": 3,
+          "vector_match_strength": "Low",
+          "key_standards": [],
+          "is_discussing_508": true,
+          "compliance_explanation": "Non-compliant - Insufficient or missing accessibility requirements for EIT procurement",
+          "is_compliant": false,
+          "compliance_details": {
+            "has_explicit_508_mention": false,
+            "has_alternative_regs": false,
+            "alternative_regs_found": [],
+            "is_cots_product": false,
+            "website_source": "SAM",
+            "false_positives_filtered": [],
+            "llm_match_strength": 3,
+            "vector_matches": 0,
+            "is_discussing_accessibility": true,
+            "average_match_quality": 0.0,
+            "high_quality_matches": 0,
+            "has_validated_meaningful_match": false,
+            "meaningful_matches_count": 0,
+            "high_quality_meaningful_matches_count": 0,
+            "explicit_accessibility_matches_count": 0,
+            "compliance_language_matches_count": 0,
+            "applicability_conflict_detected": true,
+            "applicability_resolution_method": "no_matches_detected",
+            "applicability_override_reason": "File-level assessment says applicable but vector matching found no supporting evidence",
+            "compliance_conflict_detected": false,
+            "compliance_resolution_method": "standard_logic",
+            "compliance_decision_reasoning": "Insufficient evidence for compliance: 0 meaningful matches, 0 total matches, avg_quality=0.00, LLM_strength=3, discussing_508=True",
+            "original_is_508_applicable": true,
+            "original_applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements."
+          },
+          "recommendations": [
+            "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+            "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+            "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+            "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+            "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+          ],
+          "file_quality_metrics": {
+            "total_matches": 0,
+            "average_match_quality": 0.0,
+            "high_quality_matches_count": 0,
+            "meaningful_matches_ratio": 0.0,
+            "false_positive_matches_filtered": 0,
+            "explicit_mentions_count": 0,
+            "compliance_language_count": 0,
+            "average_ict_relevance": 0.0
+          },
+          "processing_stats": {
+            "total_chunks_processed": 7,
+            "chunks_filtered_out": 0,
+            "filtering_efficiency_ratio": 1.0,
+            "processing_time_ms": 253,
+            "average_match_quality": 0.0,
+            "high_quality_matches_count": 0,
+            "meaningful_matches_ratio": 0.0
+          },
+          "match_summary_stats": {
+            "total_matches": 0,
+            "quality_distribution": {},
+            "category_distribution": {},
+            "false_positive_analysis": {},
+            "processing_efficiency": {
+              "total_chunks_processed": 7,
+              "chunks_filtered_out": 0,
+              "filtering_efficiency_ratio": 1.0,
+              "average_match_quality": 0.0,
+              "high_quality_matches_count": 0,
+              "meaningful_matches_ratio": 0.0,
+              "processing_time_ms": 253
+            }
+          },
+          "overall_compliance_score": {
+            "overall_score": 0.0,
+            "confidence": "low",
+            "assessment": "no_matches_found"
+          },
+          "full_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n",
+          "filtered_text": "SOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n"
+        },
+        "llm_interactions": [
+          {
+            "stage": "applicability_analysis",
+            "method": "assess_508_applicability",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "\nYou are an expert federal solicitation analyst with enhanced Section 508 compliance expertise. \n\n**PRIMARY TASK**: Determine whether the **actual product or service being procured** (not the submission process) is subject to Section 508 accessibility requirements.\n\n**ENHANCED ANALYSIS FRAMEWORK**:\n\n\u274c **COMPLETELY IGNORE (False Positives)**:\n- Quote submission formats (Word, Excel, PDF, submission portals)\n- Administrative submission requirements and deadlines\n- Contract vehicles, CLINs, evaluation factors, generic FAR clauses\n- Kaspersky prohibition clauses (FAR 52.204-19) - these are security, not accessibility\n- Standard contract boilerplate language\n\n\u2705 **FOCUS ON (True Indicators)**:\n- The actual item/service being purchased (software, hardware, training, systems)\n- Whether it includes Electronic & Information Technology (EIT) used by people\n- Digital interfaces, embedded software, or user-facing technology\n- Web portals, applications, databases, or interactive systems\n- Training or services related to accessible technology\n\n**ENHANCED CONTEXT AWARENESS**:\n- **DIBBS procurements**: Often Navy parts/components - assess if they have digital interfaces\n- **NECO procurements**: Standard forms - typically not subject to 508\n- **SAM procurements**: General federal - apply standard 508 analysis\n- **COTS products**: Commercial items may have different compliance expectations\n\n**SPECIAL CONSIDERATIONS**:\n- Simple peripheral devices (headsets, keyboards, mice) with NO embedded digital interface = NOT subject to 508\n- Hardware WITH embedded software/displays/menus = MAY be subject to 508\n- Any web-based system, software application, or digital platform = LIKELY subject to 508\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 DOCUMENT (truncated to 15 kB) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nSOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n**OUTPUT FORMAT**: Return ONLY this JSON schema with enhanced fields:\n\n{\n  \"is_508_applicable\": true/false,\n  \"confidence_score\": 1-10,\n  \"key_eit_indicators\": [\"specific technology keywords found\"],\n  \"applicability_explanation\": \"2-3 sentences explaining decision (NO mention of submission formats)\",\n  \"accessibility_considerations\": \"Specific accessibility features needed or 'None' if not applicable\",\n  \"is_physical_only\": true/false,\n  \"has_explicit_508_mention\": true/false,\n  \"alternative_accessibility_regs\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"is_cots_product\": true/false,\n  \"website_source_indicators\": [\"DIBBS\", \"NECO\", \"SAM\", \"PIEE\", \"Unknown\"],\n  \"false_positive_flags\": [\"admin_format_reference\", \"kaspersky_clause\", etc.],\n  \"procurement_context\": \"Brief context about type of procurement\",\n  \"ict_complexity\": \"Simple/Medium/Complex\"\n}\n",
+            "raw_response": "{\"is_508_applicable\": true, \"confidence_score\": 8, \"key_eit_indicators\": [\"embedded software\", \"digital interfaces\", \"user-facing technology\"], \"applicability_explanation\": \"The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.\", \"accessibility_considerations\": \"Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.\", \"is_physical_only\": false, \"has_explicit_508_mention\": false, \"alternative_accessibility_regs\": [], \"is_cots_product\": false, \"website_source_indicators\": [\"SAM\"], \"false_positive_flags\": [\"admin_format_reference\", \"kaspersky_clause\"], \"procurement_context\": \"This is a general federal procurement for a civil works construction project, which may include some EIT components.\", \"ict_complexity\": \"Medium\"}",
+            "parsed_result": {
+              "is_508_applicable": true,
+              "confidence_score": 8,
+              "key_eit_indicators": [
+                "embedded software",
+                "digital interfaces",
+                "user-facing technology"
+              ],
+              "applicability_explanation": "The levee reinforcement and flood control project involves construction work that does not directly include electronic and information technology (EIT) products or services. However, the project may include digital interfaces, embedded software, or user-facing technology components that would be subject to Section 508 accessibility requirements.",
+              "accessibility_considerations": "Accessibility features may be required for any digital systems, software, or user interfaces that are part of the construction project, such as compliance with WCAG 2.1 guidelines.",
+              "is_physical_only": false,
+              "has_explicit_508_mention": false,
+              "alternative_accessibility_regs": [],
+              "is_cots_product": false,
+              "website_source_indicators": [
+                "SAM"
+              ],
+              "false_positive_flags": [
+                "admin_format_reference",
+                "kaspersky_clause"
+              ],
+              "procurement_context": "This is a general federal procurement for a civil works construction project, which may include some EIT components.",
+              "ict_complexity": "Medium"
+            },
+            "input_text_length": 2824,
+            "latency_ms": 3773.1881141662598
+          },
+          {
+            "stage": "ict_analysis",
+            "method": "analyze_ict_types",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "You are an expert in Section 508 compliance analysis. Perform an enhanced analysis of ICT types and context for the following solicitation.\n\n**ICT TYPES TO EVALUATE**:\n- ICT Products\n- ICT Services\n- Electronic Content\n- Software\n- Hardware\n- Support Documentation & Services\n\n**EXEMPTIONS TO CONSIDER**:\n- National Security Exemption\n- Undue Burden Exemption\n- ICT Functions in Maintenance and Monitoring Spaces Exception\n- Fundamental Alteration Exception\n- Federal Contracts Exception\n\n**ENHANCED CONTEXT ANALYSIS**:\n1. **Procurement source assessment**:\n   - DIBBS: Often Navy parts/components, may not require ICT compliance\n   - NECO: Standard forms, typically non-ICT\n   - SAM: General federal procurements\n2. **ICT vs. Non-ICT distinction**:\n   - True ICT systems: software, websites, digital interfaces, databases\n   - Physical items with incidental software: may or may not be ICT\n   - Simple hardware devices: typically not ICT unless they have user interfaces\n3. **COTS product considerations**:\n   - Commercial products have different compliance expectations\n   - Vendor responsibility vs. government configuration\n4. **False trigger filtering**:\n   - Kaspersky prohibition clauses (security, not ICT procurement)\n   - Administrative software references (submission tools, not procured items)\n\n**SOLICITATION TEXT**:\nSOLICITATION NUMBER: USACE-2025-CON-7231\nTITLE: Levee Reinforcement and Flood Control \u2013 Mississippi River Basin\nAGENCY: U.S. Army Corps of Engineers\nDATE ISSUED: January 20, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe U.S. Army Corps of Engineers (USACE) seeks qualified contractors to perform structural reinforcement of approximately 12 miles of existing levee systems along the Lower Mississippi River Basin in Plaquemines Parish, Louisiana.\n\nThis project involves earthwork construction, concrete placement, steel sheet pile driving, and erosion control measures to restore and enhance flood protection infrastructure to meet current design standards.\n\nSECTION 2 \u2013 WORK REQUIREMENTS\n\n2.1 Earthwork and Grading\n  (a) Excavation and removal of approximately 45,000 cubic yards of existing degraded material\n  (b) Placement and compaction of 60,000 cubic yards of engineered fill material\n  (c) Grading to achieve design cross-section profiles as specified in Drawing Set C-100 through C-145\n  (d) Topsoil placement and seeding for erosion control on completed sections\n\n2.2 Concrete Construction\n  (a) Cast-in-place reinforced concrete floodwalls (Type III Portland cement)\n  (b) Concrete cap installation on existing steel sheet pile sections\n  (c) Expansion joint installation per USACE EM 1110-2-2104\n\n2.3 Steel Sheet Pile Installation\n  (a) Hot-rolled steel sheet piles (AZ-26 or equivalent) driven to minimum tip elevation\n  (b) Welded steel connections at intersections and transitions\n  (c) Cathodic protection system installation per USACE standards\n\n2.4 Erosion Control\n  (a) Riprap placement along riverside slopes (Class 30 stone)\n  (b) Geotextile fabric underlayment\n  (c) Articulated concrete mat installation in high-velocity zones\n\nSECTION 3 \u2013 SAFETY REQUIREMENTS\n\n3.1 The contractor shall comply with EM 385-1-1 (Safety and Health Requirements Manual).\n3.2 All personnel shall complete OSHA 30-hour construction safety training.\n3.3 Daily safety briefings and weekly toolbox talks are required.\n\nSECTION 4 \u2013 ENVIRONMENTAL COMPLIANCE\n\n4.1 Work shall comply with all applicable Clean Water Act (Section 404) permit conditions.\n4.2 The contractor shall implement a Stormwater Pollution Prevention Plan (SWPPP).\n4.3 Work within designated wetland areas requires environmental monitor presence.\n4.4 All activities shall comply with the Endangered Species Act consultation requirements.\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach for Levee Construction (35%)\n5.2 Past Performance on Similar USACE or Civil Works Projects (30%)\n5.3 Safety Record and Safety Plan (20%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.236-2 \u2013 Differing Site Conditions\nFAR 52.236-3 \u2013 Site Investigation and Conditions Affecting the Work\nFAR 52.236-5 \u2013 Material and Workmanship\nFAR 52.236-13 \u2013 Accident Prevention\n\n\n**ANALYSIS TASK**:\n1. For each ICT Type, determine applicability with confidence scoring\n2. Identify any applicable exemptions with reasoning\n3. Assess procurement context and source implications\n4. Evaluate ICT complexity and accessibility risk level\n5. Detect false triggers and provide filtering recommendations\n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced ICT analysis:\n{\n  \"ict_types\": { \"ICT Products\": boolean, \"ICT Services\": boolean, \"Electronic Content\": boolean, \"Software\": boolean, \"Hardware\": boolean, \"Support Documentation & Services\": boolean },\n  \"ict_confidence_scores\": { \"ICT Products\": float, \"ICT Services\": float, \"Electronic Content\": float, \"Software\": float, \"Hardware\": float, \"Support Documentation & Services\": float },\n  \"exemptions\": { \"National Security Exemption\": boolean, \"Undue Burden Exemption\": boolean, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": boolean, \"Fundamental Alteration Exception\": boolean, \"Federal Contracts Exception\": boolean },\n  \"explanation\": \"Comprehensive 3-5 sentence explanation of ICT assessment\",\n  \"procurement_context\": \"DIBBS/NECO/SAM/PIEE/Unknown\",\n  \"is_likely_non_ict\": boolean,\n  \"ict_complexity\": \"Simple/Medium/Complex\",\n  \"accessibility_risk_level\": \"Low/Medium/High\",\n  \"false_trigger_detected\": boolean,\n  \"false_trigger_types\": [\"kaspersky\", \"admin_software\", etc.],\n  \"cots_indicators\": [\"phrases indicating COTS products\"],\n  \"hardware_components\": [\"list of hardware items identified\"],\n  \"software_components\": [\"list of software items identified\"],\n  \"user_interface_requirements\": [\"interface requirements found\"],\n  \"navy_parts_indicators\": boolean,\n  \"recommended_508_applicability\": boolean\n}\n",
+            "raw_response": "{\"ict_types\": {\"ICT Products\": true, \"ICT Services\": false, \"Electronic Content\": false, \"Software\": true, \"Hardware\": true, \"Support Documentation & Services\": true}, \"ict_confidence_scores\": {\"ICT Products\": 0.8, \"ICT Services\": 0.2, \"Electronic Content\": 0.3, \"Software\": 0.7, \"Hardware\": 0.9, \"Support Documentation & Services\": 0.6}, \"exemptions\": {\"National Security Exemption\": false, \"Undue Burden Exemption\": false, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": false, \"Fundamental Alteration Exception\": false, \"Federal Contracts Exception\": true}, \"explanation\": \"The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.\", \"procurement_context\": \"USACE\", \"is_likely_non_ict\": false, \"ict_complexity\": \"Medium\", \"accessibility_risk_level\": \"Medium\", \"false_trigger_detected\": false, \"false_trigger_types\": [], \"cots_indicators\": [], \"hardware_components\": [\"Steel sheet piles\", \"Concrete\", \"Riprap and geotextile fabric\", \"Articulated concrete mats\"], \"software_components\": [\"Design software\", \"Monitoring and control systems\"], \"user_interface_requirements\": [\"Operator interfaces for monitoring and control systems\"], \"navy_parts_indicators\": false, \"recommended_508_applicability\": true}",
+            "parsed_result": {
+              "ict_types": {
+                "ICT Products": true,
+                "ICT Services": false,
+                "Electronic Content": false,
+                "Software": true,
+                "Hardware": true,
+                "Support Documentation & Services": true
+              },
+              "ict_confidence_scores": {
+                "ICT Products": 0.8,
+                "ICT Services": 0.2,
+                "Electronic Content": 0.3,
+                "Software": 0.7,
+                "Hardware": 0.9,
+                "Support Documentation & Services": 0.6
+              },
+              "exemptions": {
+                "National Security Exemption": false,
+                "Undue Burden Exemption": false,
+                "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+                "Fundamental Alteration Exception": false,
+                "Federal Contracts Exception": true
+              },
+              "explanation": "The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.",
+              "procurement_context": "USACE",
+              "is_likely_non_ict": false,
+              "ict_complexity": "Medium",
+              "accessibility_risk_level": "Medium",
+              "false_trigger_detected": false,
+              "false_trigger_types": [],
+              "cots_indicators": [],
+              "hardware_components": [
+                "Steel sheet piles",
+                "Concrete",
+                "Riprap and geotextile fabric",
+                "Articulated concrete mats"
+              ],
+              "software_components": [
+                "Design software",
+                "Monitoring and control systems"
+              ],
+              "user_interface_requirements": [
+                "Operator interfaces for monitoring and control systems"
+              ],
+              "navy_parts_indicators": false,
+              "recommended_508_applicability": true
+            },
+            "input_text_length": 2824,
+            "latency_ms": 4966.559886932373
+          },
+          {
+            "stage": "compliance_analysis",
+            "method": "analyze_508_compliance",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "You are an expert Section 508 compliance analyst making a FINAL determination.\n\nYou are the last step in an automated analysis pipeline. The previous steps have already:\n1. Assessed whether Section 508 applies to this solicitation\n2. Identified what types of ICT are involved\n3. Used RAG to find sections of the document that match known 508 standards\n4. Had an AI explain and validate each match\n\nBelow is the complete evidence gathered by the pipeline. Use ALL of this evidence to make your final compliance determination.\n\n**IMPORTANT**: A solicitation is COMPLIANT if it includes appropriate Section 508 / accessibility language for the ICT being procured. Do NOT judge the document's own formatting \u2014 judge whether the solicitation CONTENT adequately addresses accessibility.\n\n**FALSE POSITIVE FILTERING**:\n- FAR 52.204-19 (Kaspersky prohibition) is NOT accessibility related\n- Administrative submission requirements are NOT accessibility\n- Focus on substantive accessibility requirements\n\n=== PIPELINE EVIDENCE SUMMARY ===\n\n--- Step 1: Applicability Assessment ---\n508 Applicable: True\nConfidence: 8\nHas explicit 508 mention: False\nExplanation: N/A\n\n--- Step 2: ICT Types Detected ---\n{\n  \"ICT Products\": true,\n  \"ICT Services\": false,\n  \"Electronic Content\": false,\n  \"Software\": true,\n  \"Hardware\": true,\n  \"Support Documentation & Services\": true\n}\nICT Explanation: The solicitation includes several ICT types, such as hardware (e.g., steel sheet piles, concrete, and erosion control materials), software (e.g., for design and monitoring), and support documentation. While there are some non-ICT elements, the overall project involves a significant amount of ICT-related components. The Federal Contracts Exception likely applies, as this is a standard government construction project.\n\n--- Step 3: RAG Matches Against 508 Standards ---\nTotal matches found: 0\nMeaningful matches: 0\nMatch strength: Low\nExplicit 508 mentions: 0\n\n--- Meaningful Match Details ---\nNo meaningful matches found.\n\n--- Document Context ---\nWebsite source: SAM\nCOTS product: False\nAlternative accessibility regs: []\nFalse positives filtered: []\n\n\n**SECTION 508 STANDARD (for reference)**:\n5790 Federal Register / Vol. 82, No. 11 / Wednesday, January 18, 2017 / Rules and Regulations ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD 36 CFR Parts 1193 and 1194 RIN 3014\u2013AA37 Information and Communication Technology (ICT) Standards and Guidelines AGENCY: Architectural and Transportation Barriers Compliance Board. ACTION: Final rule. SUMMARY: We, the Architectural and Transportation Barriers Compliance Board (Access Board or Board), are revising and updating, in a single rulemaking, our standards for electronic and information technology developed, procured, maintained, or used by Federal agencies covered by section 508 of the Rehabilitation Act of 1973, as well as our guidelines for telecommunications equipment and customer premises equipment covered by Section 255 of the Communications Act of 1934. The revisions and updates to the section 508-based standards and section 255-based guidelines are intended to ensure that information and communication technology covered by the respective statutes is accessible to and usable by individuals with disabilities. DATES: This final rule is effective March 20, 2017. However, compliance with the section 508-based standards is not required until January 18, 2018. Compliance with the section 255-based guidelines is not required until the guidelines are adopted by the Federal Communications Commission. The incorporation by reference of certain publications listed in the final rule is approved by the Director of the Federal Register as of March 20, 2017. FOR FURTHER INFORMATION CONTACT: Timothy Creagan, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130016 (voice) or (202) 272\u20130074 (TTY). Or Bruce Bailey, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130024 (voice) or (202) 272\u20130070 (TTY) Email addresses: 508@access-board.gov. SUPPLEMENTARY INFORMATION: I. Executive Summary A. Purpose and Legal Authority In this final rule, the Access Board is updating its existing Electronic and Information Technology Accessibility Standards under section 508 of the Rehabilitation Act of 1973, (\u2018\u2018508 Standards\u2019\u2019), as well as our Telecommunications Act Accessibility Guidelines under Section 255 of the Communications Act of 1934 (\u2018\u2018255 Guidelines\u2019\u2019). Given the passage of nearly two decades since their issuance, the existing 508 Standards and 255 Guidelines are in need of a \u2018\u2018refresh\u2019\u2019 in several important respects. This final rule is intended to, among other things, address advances in information and communication technology that have occurred since the guidelines and standards were issued in 1998 and 2000 respectively, harmonize with accessibility standards developed by standards organizations worldwide in recent years, and ensure consistency with the Board\u2019s regulations that have been promulgated since the late 1990s. The Revised 508 Standards and 255 Guidelines support the access needs of individuals with disabilities, \n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced analysis:\n{\n  \"is_discussing_508\": boolean,\n  \"compliance_explanation\": \"Detailed 2-3 sentence explanation referencing pipeline evidence\",\n  \"match_strength\": integer (1-10 rating of specificity and actionability),\n  \"specific_requirements\": [\"list of specific accessibility requirements found\"],\n  \"has_explicit_mention\": boolean,\n  \"alternative_regs_found\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"false_positive_indicators\": [\"kaspersky_clause\", \"admin_language\", etc.],\n  \"procurement_context\": \"DIBBS/NECO/SAM/Unknown\",\n  \"is_cots_related\": boolean,\n  \"vendor_responsibilities\": [\"list of vendor accessibility obligations\"],\n  \"accessibility_standards_mentioned\": [\"WCAG 2.1\", \"Section 508\", etc.],\n  \"recommended_actions\": \"Brief description of needed improvements or confirmation of adequacy\",\n  \"quality_indicators\": [\"high\", \"medium\", \"low\"] assessment\n}\n",
+            "raw_response": "{\"is_discussing_508\": true, \"compliance_explanation\": \"The solicitation includes several ICT-related components such as hardware, software, and support documentation, indicating that Section 508 applies. However, the pipeline analysis did not find any meaningful matches to specific Section 508 requirements, and there is no explicit mention of Section 508 in the document. Without clear accessibility language, the solicitation does not appear to adequately address Section 508 compliance.\", \"match_strength\": 3, \"specific_requirements\": [], \"has_explicit_mention\": false, \"alternative_regs_found\": [], \"false_positive_indicators\": [\"FAR 52.204-19 (Kaspersky prohibition)\", \"Administrative submission requirements\"], \"procurement_context\": \"SAM\", \"is_cots_related\": false, \"vendor_responsibilities\": [], \"accessibility_standards_mentioned\": [], \"recommended_actions\": \"The solicitation should be updated to include clear and specific language addressing the accessibility requirements for the ICT components being procured, such as referencing the applicable Section 508 standards.\", \"quality_indicators\": \"low\"}",
+            "parsed_result": {
+              "is_discussing_508": true,
+              "compliance_explanation": "The solicitation includes several ICT-related components such as hardware, software, and support documentation, indicating that Section 508 applies. However, the pipeline analysis did not find any meaningful matches to specific Section 508 requirements, and there is no explicit mention of Section 508 in the document. Without clear accessibility language, the solicitation does not appear to adequately address Section 508 compliance.",
+              "match_strength": 3,
+              "specific_requirements": [],
+              "has_explicit_mention": false,
+              "alternative_regs_found": [],
+              "false_positive_indicators": [
+                "FAR 52.204-19 (Kaspersky prohibition)",
+                "Administrative submission requirements"
+              ],
+              "procurement_context": "SAM",
+              "is_cots_related": false,
+              "vendor_responsibilities": [],
+              "accessibility_standards_mentioned": [],
+              "recommended_actions": "The solicitation should be updated to include clear and specific language addressing the accessibility requirements for the ICT components being procured, such as referencing the applicable Section 508 standards.",
+              "quality_indicators": "low"
+            },
+            "input_text_length": 1134,
+            "latency_ms": 3252.067804336548
+          },
+          {
+            "stage": "recommendations",
+            "method": "generate_recommendations",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "You are an expert Section 508 compliance analyst providing enhanced, actionable recommendations for a government solicitation based on comprehensive analysis.\n\n**ENHANCED ANALYSIS SUMMARY**:\n- **ICT Types Identified**: ICT Products, Software, Hardware, Support Documentation & Services\n- **Current Compliance Status**: Non-Compliant\n- **Vector Matches Found**: 0 (high-quality: 0)\n- **Explicit Section 508 Mention**: False\n- **Alternative Regulations Found**: None\n- **COTS Product Identified**: False\n- **Procurement Context**: SAM\n- **Average Match Quality**: 0/1.0\n- **False Positives Detected**: False\n\n**ENHANCED RECOMMENDATION FRAMEWORK**:\n1. **Quality-Based Recommendations**:\n   - High quality matches: Focus on maintaining and expanding good practices\n   - Low quality matches: Emphasize specificity and actionable requirements\n   - False positives: Clarify actual accessibility vs. administrative requirements\n\n2. **Context-Specific Guidance**:\n   - **COTS Products**: Vendor responsibility, configuration, testing requirements\n   - **DIBBS/Navy Context**: Operational environment, alternative compliance paths\n   - **Alternative Regulations**: Build upon existing accessibility language\n   - **High-Risk ICT**: Comprehensive testing and validation requirements\n\n3. **Procurement-Specific Considerations**:\n   - Contract language improvements\n   - Vendor deliverable specifications\n   - Evaluation criteria enhancements\n   - Post-award compliance monitoring\n\n**TASK**: Generate 4-6 specific, actionable recommendations tailored to the analysis above. Each recommendation should be:\n- Specific to the identified ICT types and compliance gaps\n- Actionable with clear implementation steps\n- Appropriate for the procurement context and quality level\n- Focused on improving accessibility outcomes\n\n**SPECIAL FOCUS AREAS**:\n- **Quality Improvement**: Focus on specific, measurable accessibility requirements\n\n**OUTPUT FORMAT**: Return ONLY a JSON array of recommendation strings:\n[\"Specific recommendation 1...\", \"Specific recommendation 2...\", ...]\n\nEach recommendation should be 1-2 sentences and directly actionable.",
+            "raw_response": "[\"Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.\", \"Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.\", \"Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.\", \"Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.\", \"Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period.\"]",
+            "parsed_result": {
+              "items": [
+                "Require vendors to provide detailed Voluntary Product Accessibility Template (VPAT) documentation for all proposed ICT products, software, and hardware, with specific, testable criteria for Section 508 compliance.",
+                "Mandate comprehensive accessibility testing of all ICT components, including user interface, content, and support documentation, against WCAG 2.1 Level AA success criteria prior to contract award.",
+                "Specify that all software and web-based applications must achieve a minimum of 80% passing score on automated accessibility scans, with a plan to address remaining issues prior to deployment.",
+                "Include specific contract language requiring vendors to provide hands-on accessibility training for end-users and IT support staff to ensure effective use of accessible features.",
+                "Establish a post-award compliance monitoring program, including periodic audits and user feedback mechanisms, to ensure ongoing adherence to Section 508 requirements throughout the contract period."
+              ]
+            },
+            "input_text_length": 325,
+            "latency_ms": 3025.256872177124
+          }
+        ]
+      }
+    ]
+  }
+}

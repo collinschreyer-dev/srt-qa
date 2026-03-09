@@ -1,30 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Section 508 Pipeline Evaluation</title>
   <style>
     /* ── Reset & Base ─────────────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     :root {
-      --clr-bg:        #f4f6f9;
-      --clr-surface:   #ffffff;
-      --clr-primary:   #2563eb;
+      --clr-bg: #f4f6f9;
+      --clr-surface: #ffffff;
+      --clr-primary: #2563eb;
       --clr-primary-h: #1d4ed8;
-      --clr-accent:    #10b981;
-      --clr-danger:    #ef4444;
-      --clr-warning:   #f59e0b;
-      --clr-text:      #1e293b;
-      --clr-muted:     #64748b;
-      --clr-border:    #e2e8f0;
-      --clr-header:    #0f172a;
-      --radius:        8px;
-      --shadow:        0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
-      --shadow-lg:     0 4px 12px rgba(0,0,0,.1);
-      --font:          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      --mono:          "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
+      --clr-accent: #10b981;
+      --clr-danger: #ef4444;
+      --clr-warning: #f59e0b;
+      --clr-text: #1e293b;
+      --clr-muted: #64748b;
+      --clr-border: #e2e8f0;
+      --clr-header: #0f172a;
+      --radius: 8px;
+      --shadow: 0 1px 3px rgba(0, 0, 0, .08), 0 1px 2px rgba(0, 0, 0, .06);
+      --shadow-lg: 0 4px 12px rgba(0, 0, 0, .1);
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
     }
 
     body {
@@ -355,10 +362,25 @@
       letter-spacing: .3px;
     }
 
-    .badge-pending   { background: #f1f5f9; color: var(--clr-muted); }
-    .badge-running   { background: #dbeafe; color: var(--clr-primary); }
-    .badge-complete  { background: #d1fae5; color: #065f46; }
-    .badge-error     { background: #fee2e2; color: #991b1b; }
+    .badge-pending {
+      background: #f1f5f9;
+      color: var(--clr-muted);
+    }
+
+    .badge-running {
+      background: #dbeafe;
+      color: var(--clr-primary);
+    }
+
+    .badge-complete {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .badge-error {
+      background: #fee2e2;
+      color: #991b1b;
+    }
 
     /* JSON display */
     .json-display {
@@ -410,7 +432,8 @@
       display: block;
     }
 
-    .llm-prompt, .llm-response {
+    .llm-prompt,
+    .llm-response {
       margin-bottom: 10px;
     }
 
@@ -422,8 +445,13 @@
       margin-bottom: 4px;
     }
 
-    .llm-label-prompt  { color: var(--clr-primary); }
-    .llm-label-response { color: var(--clr-accent); }
+    .llm-label-prompt {
+      color: var(--clr-primary);
+    }
+
+    .llm-label-response {
+      color: var(--clr-accent);
+    }
 
     .llm-text {
       background: #f8fafc;
@@ -522,9 +550,20 @@
       letter-spacing: .3px;
     }
 
-    .match-badge-meaningful { background: #d1fae5; color: #065f46; }
-    .match-badge-not-meaningful { background: #fef3c7; color: #92400e; }
-    .match-badge-fp { background: #fee2e2; color: #991b1b; }
+    .match-badge-meaningful {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .match-badge-not-meaningful {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .match-badge-fp {
+      background: #fee2e2;
+      color: #991b1b;
+    }
 
     .match-score-bar {
       display: inline-block;
@@ -587,10 +626,25 @@
       color: var(--clr-text);
     }
 
-    .match-tag.tag-green { background: #d1fae5; color: #065f46; }
-    .match-tag.tag-blue  { background: #dbeafe; color: #1e40af; }
-    .match-tag.tag-amber { background: #fef3c7; color: #92400e; }
-    .match-tag.tag-red   { background: #fee2e2; color: #991b1b; }
+    .match-tag.tag-green {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .match-tag.tag-blue {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .match-tag.tag-amber {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .match-tag.tag-red {
+      background: #fee2e2;
+      color: #991b1b;
+    }
 
     .match-grid {
       display: grid;
@@ -599,7 +653,9 @@
     }
 
     @media (max-width: 700px) {
-      .match-grid { grid-template-columns: 1fr; }
+      .match-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* ── Document Viewer ──────────────────────────────────── */
@@ -683,8 +739,15 @@
       color: var(--clr-muted);
     }
 
-    .compliance-yes { color: #065f46; font-weight: 600; }
-    .compliance-no  { color: #991b1b; font-weight: 600; }
+    .compliance-yes {
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    .compliance-no {
+      color: #991b1b;
+      font-weight: 600;
+    }
 
     /* ── Download Button ──────────────────────────────────── */
     #download-btn {
@@ -713,7 +776,9 @@
     }
 
     @keyframes spin {
-      to { transform: rotate(360deg); }
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     /* ── Stage Running Indicator ──────────────────────────── */
@@ -1050,17 +1115,34 @@
     }
 
     /* ── Utility ──────────────────────────────────────────── */
-    .hidden { display: none !important; }
-    .mt-12 { margin-top: 12px; }
-    .mt-16 { margin-top: 16px; }
-    .text-center { text-align: center; }
-    .text-muted { color: var(--clr-muted); }
-    .text-sm { font-size: 13px; }
+    .hidden {
+      display: none !important;
+    }
+
+    .mt-12 {
+      margin-top: 12px;
+    }
+
+    .mt-16 {
+      margin-top: 16px;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-muted {
+      color: var(--clr-muted);
+    }
+
+    .text-sm {
+      font-size: 13px;
+    }
 
     /* ── Settings Panel ───────────────────────────────────── */
     .settings-toggle-btn {
       background: transparent;
-      border: 1px solid rgba(255,255,255,.2);
+      border: 1px solid rgba(255, 255, 255, .2);
       color: #94a3b8;
       padding: 6px 14px;
       border-radius: 6px;
@@ -1074,9 +1156,9 @@
     }
 
     .settings-toggle-btn:hover {
-      background: rgba(255,255,255,.08);
+      background: rgba(255, 255, 255, .08);
       color: #e2e8f0;
-      border-color: rgba(255,255,255,.3);
+      border-color: rgba(255, 255, 255, .3);
     }
 
     .settings-toggle-btn.has-key {
@@ -1105,7 +1187,9 @@
     }
 
     @media (max-width: 700px) {
-      .settings-grid { grid-template-columns: 1fr; }
+      .settings-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .settings-field {
@@ -1216,10 +1300,114 @@
       margin-right: 2px;
     }
 
-    .key-status-dot.connected { background: #10b981; }
-    .key-status-dot.disconnected { background: #ef4444; }
+    .key-status-dot.connected {
+      background: #10b981;
+    }
+
+    .key-status-dot.disconnected {
+      background: #ef4444;
+    }
+
+    /* ── Examples Panel ──────────────────────────────────────── */
+    .examples-description {
+      font-size: 13px;
+      color: var(--clr-muted);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .examples-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 800px) {
+      .examples-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .example-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 16px;
+      border: 2px solid var(--clr-border);
+      border-radius: 10px;
+      background: var(--clr-surface);
+      cursor: pointer;
+      transition: border-color .2s, box-shadow .2s, transform .15s;
+      text-align: left;
+    }
+
+    .example-btn:hover {
+      border-color: var(--clr-primary);
+      box-shadow: 0 4px 16px rgba(37, 99, 235, .12);
+      transform: translateY(-2px);
+    }
+
+    .example-btn:active {
+      transform: translateY(0);
+    }
+
+    .example-btn.loading {
+      opacity: .6;
+      pointer-events: none;
+    }
+
+    .example-btn.active-example {
+      border-color: var(--clr-primary);
+      background: rgba(37, 99, 235, .04);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, .1);
+    }
+
+    .example-btn-icon {
+      font-size: 28px;
+    }
+
+    .example-btn-label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--clr-text);
+    }
+
+    .example-btn-desc {
+      font-size: 12px;
+      color: var(--clr-muted);
+      line-height: 1.5;
+    }
+
+    .example-btn-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .3px;
+      width: fit-content;
+    }
+
+    .example-tag-compliant {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .example-tag-noncompliant {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .example-tag-na {
+      background: #f1f5f9;
+      color: var(--clr-muted);
+    }
   </style>
 </head>
+
 <body>
 
   <!-- ═══ Header ═══ -->
@@ -1247,9 +1435,10 @@
         <!-- API Key -->
         <div class="settings-field full-width">
           <label class="settings-label" for="setting-api-key">OpenAI API Key</label>
-          <input type="password" class="settings-input" id="setting-api-key"
-                 placeholder="sk-proj-..." autocomplete="off">
-          <div class="settings-hint">Your key stays in your browser session and is sent only to your server. Never stored on disk.</div>
+          <input type="password" class="settings-input" id="setting-api-key" placeholder="sk-proj-..."
+            autocomplete="off">
+          <div class="settings-hint">Your key stays in your browser session and is sent only to your server. Never
+            stored on disk.</div>
         </div>
 
         <!-- Model -->
@@ -1281,8 +1470,7 @@
         <div class="settings-field">
           <label class="settings-label">Temperature</label>
           <div class="settings-range-row">
-            <input type="range" class="settings-range" id="setting-temperature"
-                   min="0" max="2" step="0.05" value="0.3">
+            <input type="range" class="settings-range" id="setting-temperature" min="0" max="2" step="0.05" value="0.3">
             <span class="settings-range-value" id="temp-display">0.30</span>
           </div>
           <div class="settings-hint">Lower = more focused and deterministic. Higher = more creative.</div>
@@ -1292,8 +1480,7 @@
         <div class="settings-field">
           <label class="settings-label">Top P</label>
           <div class="settings-range-row">
-            <input type="range" class="settings-range" id="setting-top-p"
-                   min="0" max="1" step="0.05" value="1.0">
+            <input type="range" class="settings-range" id="setting-top-p" min="0" max="1" step="0.05" value="1.0">
             <span class="settings-range-value" id="topp-display">1.00</span>
           </div>
           <div class="settings-hint">Nucleus sampling. 1.0 = consider all tokens. Lower = more focused.</div>
@@ -1324,6 +1511,25 @@
             ⬆️ Upload Files
           </button>
           <span id="upload-status" class="text-sm text-muted"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Examples Panel ── -->
+    <section class="card" id="examples-panel">
+      <div class="card-header">
+        <span>🎯</span> Try an Example
+        <span style="margin-left:auto;font-size:12px;font-weight:400;color:var(--clr-muted);">Pre-computed results from
+          real pipeline runs</span>
+      </div>
+      <div class="card-body">
+        <div class="examples-description">
+          Click any example below to see how the pipeline analyzes different types of solicitations. Each example was
+          run through the full AI pipeline and the results were saved — you can explore every stage, view RAG matches,
+          and inspect the raw LLM prompts and responses.
+        </div>
+        <div class="examples-grid" id="examples-grid">
+          <!-- Populated by JS -->
         </div>
       </div>
     </section>
@@ -1378,7 +1584,8 @@
   </main>
 
   <!-- ═══ App JavaScript ═══ -->
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 
 </body>
+
 </html>

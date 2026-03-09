@@ -1144,8 +1144,8 @@
         '<span>Match #' + (idx + 1) + '</span> ' +
         badgeHtml +
         '<span style="margin-left:auto;font-size:12px;color:var(--clr-muted);">' +
-          'Quality: <span class="match-score-bar"><span class="match-score-fill" style="width:' + qualityPct + '%;background:' + scoreColor + '"></span></span> ' +
-          qualityPct + '%</span>';
+        'Quality: <span class="match-score-bar"><span class="match-score-fill" style="width:' + qualityPct + '%;background:' + scoreColor + '"></span></span> ' +
+        qualityPct + '%</span>';
 
       var cardBody = document.createElement('div');
       cardBody.className = 'match-card-body';
@@ -1159,12 +1159,12 @@
       grid.className = 'match-grid';
       grid.innerHTML =
         '<div class="match-field">' +
-          '<div class="match-field-label">Document Chunk</div>' +
-          '<div class="match-field-value">' + escapeHtml(truncate(match.chunk_text, 500)) + '</div>' +
+        '<div class="match-field-label">Document Chunk</div>' +
+        '<div class="match-field-value">' + escapeHtml(truncate(match.chunk_text, 500)) + '</div>' +
         '</div>' +
         '<div class="match-field">' +
-          '<div class="match-field-label">Matched 508 Standard</div>' +
-          '<div class="match-field-value">' + escapeHtml(truncate(match.matched_standard, 500)) + '</div>' +
+        '<div class="match-field-label">Matched 508 Standard</div>' +
+        '<div class="match-field-value">' + escapeHtml(truncate(match.matched_standard, 500)) + '</div>' +
         '</div>';
       cardBody.appendChild(grid);
 
@@ -1318,4 +1318,139 @@
     window.location.href = '/api/run/' + currentRunId + '/download';
   });
 
+  // ─── Example Loading ──────────────────────────────────────────────
+
+  var examplesGrid = document.getElementById('examples-grid');
+
+  var EXAMPLE_META = {
+    compliant: {
+      icon: '✅',
+      tagLabel: '508 Compliant',
+      tagClass: 'example-tag-compliant',
+      title: 'Compliant — Web Portal Modernization',
+    },
+    noncompliant: {
+      icon: '❌',
+      tagLabel: 'Non-Compliant',
+      tagClass: 'example-tag-noncompliant',
+      title: 'Non-Compliant — Intelligence Dashboard',
+    },
+    not_applicable: {
+      icon: '⬜',
+      tagLabel: 'Not Applicable',
+      tagClass: 'example-tag-na',
+      title: 'Not Applicable — Levee Construction',
+    },
+  };
+
+  async function loadExamplesIndex() {
+    try {
+      var resp = await fetch('/api/examples');
+      if (!resp.ok) return;
+      var examples = await resp.json();
+      if (!examples || examples.length === 0) {
+        examplesGrid.innerHTML = '<p class="text-muted text-sm" style="grid-column:1/-1;text-align:center;">No pre-computed examples available.</p>';
+        return;
+      }
+      renderExampleButtons(examples);
+    } catch (e) {
+      console.warn('Could not load examples:', e);
+    }
+  }
+
+  function renderExampleButtons(examples) {
+    examplesGrid.innerHTML = '';
+    examples.forEach(function (ex) {
+      var meta = EXAMPLE_META[ex.key] || { icon: '📄', tagLabel: ex.key, tagClass: 'example-tag-na', title: ex.label };
+
+      var btn = document.createElement('button');
+      btn.className = 'example-btn';
+      btn.setAttribute('data-example-key', ex.key);
+      btn.innerHTML =
+        '<div class="example-btn-icon">' + meta.icon + '</div>' +
+        '<div class="example-btn-label">' + escapeHtml(meta.title) + '</div>' +
+        '<div class="example-btn-tag ' + meta.tagClass + '">' + meta.tagLabel + '</div>' +
+        '<div class="example-btn-desc">' + escapeHtml(ex.description) + '</div>';
+
+      btn.addEventListener('click', function () {
+        loadExample(ex.key, btn);
+      });
+      examplesGrid.appendChild(btn);
+    });
+  }
+
+  async function loadExample(key, btnElement) {
+    // Visual feedback
+    var allBtns = examplesGrid.querySelectorAll('.example-btn');
+    allBtns.forEach(function (b) { b.classList.remove('active-example'); });
+    btnElement.classList.add('loading', 'active-example');
+    statusText.textContent = '⏳ Loading example…';
+
+    try {
+      var resp = await fetch('/api/examples/' + encodeURIComponent(key));
+      if (!resp.ok) throw new Error('Failed to load example');
+      var data = await resp.json();
+
+      // Reset state
+      pipelineView.innerHTML = '';
+      summaryPanel.classList.remove('visible');
+      summaryContent.innerHTML = '';
+      downloadBtn.classList.remove('visible');
+      Object.keys(documentTexts).forEach(function (k) { delete documentTexts[k]; });
+      Object.keys(pipelineResults).forEach(function (k) { delete pipelineResults[k]; });
+
+      // Show file in the file list
+      if (data.results && data.results.files && data.results.files.length > 0) {
+        var fileName = data.results.files[0].file_name;
+        fileList.innerHTML = '';
+        var li = document.createElement('li');
+        li.className = 'file-item';
+        li.innerHTML =
+          '<span class="file-icon">' + (fileName.endsWith('.pdf') ? '📄' : '📝') + '</span>' +
+          '<span class="file-name">' + escapeHtml(extractFileName(fileName)) + '</span>' +
+          '<span class="file-size" style="color:var(--clr-primary);font-weight:600;">Example</span>';
+        fileList.appendChild(li);
+      }
+
+      // Replay all SSE events through the existing rendering
+      var events = data.events || [];
+      var delay = 0;
+      var STEP_DELAY = 80; // ms between events for a smooth visual cascade
+
+      for (var i = 0; i < events.length; i++) {
+        (function (evt, idx) {
+          setTimeout(function () {
+            handleStageEvent(evt);
+
+            // On last event, show completion
+            if (idx === events.length - 1) {
+              statusText.textContent = '🎉 Example loaded — explore the pipeline stages below.';
+
+              // Render the summary table
+              if (data.results) {
+                renderSummary(data.results);
+              }
+            }
+          }, delay);
+        })(events[i], i);
+        delay += STEP_DELAY;
+      }
+
+      // If no events, show results directly
+      if (events.length === 0 && data.results) {
+        statusText.textContent = '📊 Example loaded.';
+        renderSummary(data.results);
+      }
+
+    } catch (e) {
+      statusText.textContent = '❌ Failed to load example: ' + e.message;
+    } finally {
+      btnElement.classList.remove('loading');
+    }
+  }
+
+  // Load examples on startup
+  loadExamplesIndex();
+
 })();
+

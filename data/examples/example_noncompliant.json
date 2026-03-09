@@ -1,0 +1,1113 @@
+{
+  "key": "noncompliant",
+  "label": "\u274c Non-Compliant \u2014 Battlefield Intelligence Dashboard",
+  "description": "A DoD solicitation for a web-based intelligence dashboard with clear ICT deliverables (web app, mobile app, video feeds, PDF reports) but completely missing Section 508 accessibility requirements.",
+  "solicitation_id": "2f9e6284-cc58-4c35-b2e4-18ba39061a3b",
+  "run_id": "2c4da533-289f-4a32-ae8b-d88fd36de3cc",
+  "events": [
+    {
+      "stage": "document_loading",
+      "status": "in_progress",
+      "file": "sample_noncompliant.txt",
+      "result": null,
+      "llm_interaction": null,
+      "error": null
+    },
+    {
+      "stage": "document_loading",
+      "status": "complete",
+      "file": "sample_noncompliant.txt",
+      "result": {
+        "text_length": 2419,
+        "metadata": {
+          "file_name": "sample_noncompliant.txt",
+          "file_size_mb": 0.0,
+          "creation_date": "2026-03-09",
+          "modification_date": "2026-03-09",
+          "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_2f9e6284-cc58-4c35-b2e4-18ba39061a3b_2cgf3wqp/sample_noncompliant.txt"
+        },
+        "full_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n"
+      },
+      "llm_interaction": null,
+      "error": null
+    },
+    {
+      "stage": "pipeline_processing",
+      "status": "in_progress",
+      "file": "sample_noncompliant.txt",
+      "result": null,
+      "llm_interaction": null,
+      "error": null
+    },
+    {
+      "stage": "applicability_analysis",
+      "status": "complete",
+      "file": "sample_noncompliant.txt",
+      "result": {
+        "is_508_applicable": true,
+        "confidence_score": 9,
+        "key_eit_indicators": [
+          "web-based application",
+          "interactive mapping",
+          "data visualization",
+          "mobile companion application"
+        ],
+        "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+        "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+        "is_physical_only": false,
+        "has_explicit_508_mention": false,
+        "alternative_accessibility_regs": [],
+        "is_cots_product": false,
+        "website_source_indicators": [
+          "SAM"
+        ],
+        "false_positive_flags": [],
+        "procurement_context": "This is a Department of Defense procurement for a custom-developed Battlefield Intelligence Dashboard system, which is a web-based application with interactive features.",
+        "ict_complexity": "Complex"
+      },
+      "llm_interaction": {
+        "stage": "applicability_analysis",
+        "method": "assess_508_applicability",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "\nYou are an expert federal solicitation analyst with enhanced Section 508 compliance expertise. \n\n**PRIMARY TASK**: Determine whether the **actual product or service being procured** (not the submission process) is subject to Section 508 accessibility requirements.\n\n**ENHANCED ANALYSIS FRAMEWORK**:\n\n\u274c **COMPLETELY IGNORE (False Positives)**:\n- Quote submission formats (Word, Excel, PDF, submission portals)\n- Administrative submission requirements and deadlines\n- Contract vehicles, CLINs, evaluation factors, generic FAR clauses\n- Kaspersky prohibition clauses (FAR 52.204-19) - these are security, not accessibility\n- Standard contract boilerplate language\n\n\u2705 **FOCUS ON (True Indicators)**:\n- The actual item/service being purchased (software, hardware, training, systems)\n- Whether it includes Electronic & Information Technology (EIT) used by people\n- Digital interfaces, embedded software, or user-facing technology\n- Web portals, applications, databases, or interactive systems\n- Training or services related to accessible technology\n\n**ENHANCED CONTEXT AWARENESS**:\n- **DIBBS procurements**: Often Navy parts/components - assess if they have digital interfaces\n- **NECO procurements**: Standard forms - typically not subject to 508\n- **SAM procurements**: General federal - apply standard 508 analysis\n- **COTS products**: Commercial items may have different compliance expectations\n\n**SPECIAL CONSIDERATIONS**:\n- Simple peripheral devices (headsets, keyboards, mice) with NO embedded digital interface = NOT subject to 508\n- Hardware WITH embedded software/displays/menus = MAY be subject to 508\n- Any web-based system, software application, or digital platform = LIKELY subject to 508\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 DOCUMENT (truncated to 15 kB) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nSOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n**OUTPUT FORMAT**: Return ONLY this JSON schema with enhanced fields:\n\n{\n  \"is_508_applicable\": true/false,\n  \"confidence_score\": 1-10,\n  \"key_eit_indicators\": [\"specific technology keywords found\"],\n  \"applicability_explanation\": \"2-3 sentences explaining decision (NO mention of submission formats)\",\n  \"accessibility_considerations\": \"Specific accessibility features needed or 'None' if not applicable\",\n  \"is_physical_only\": true/false,\n  \"has_explicit_508_mention\": true/false,\n  \"alternative_accessibility_regs\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"is_cots_product\": true/false,\n  \"website_source_indicators\": [\"DIBBS\", \"NECO\", \"SAM\", \"PIEE\", \"Unknown\"],\n  \"false_positive_flags\": [\"admin_format_reference\", \"kaspersky_clause\", etc.],\n  \"procurement_context\": \"Brief context about type of procurement\",\n  \"ict_complexity\": \"Simple/Medium/Complex\"\n}\n",
+        "raw_response": "{\"is_508_applicable\": true, \"confidence_score\": 9, \"key_eit_indicators\": [\"web-based application\", \"interactive mapping\", \"data visualization\", \"mobile companion application\"], \"applicability_explanation\": \"The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.\", \"accessibility_considerations\": \"The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.\", \"is_physical_only\": false, \"has_explicit_508_mention\": false, \"alternative_accessibility_regs\": [], \"is_cots_product\": false, \"website_source_indicators\": [\"SAM\"], \"false_positive_flags\": [], \"procurement_context\": \"This is a Department of Defense procurement for a custom-developed Battlefield Intelligence Dashboard system, which is a web-based application with interactive features.\", \"ict_complexity\": \"Complex\"}",
+        "parsed_result": {
+          "is_508_applicable": true,
+          "confidence_score": 9,
+          "key_eit_indicators": [
+            "web-based application",
+            "interactive mapping",
+            "data visualization",
+            "mobile companion application"
+          ],
+          "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+          "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+          "is_physical_only": false,
+          "has_explicit_508_mention": false,
+          "alternative_accessibility_regs": [],
+          "is_cots_product": false,
+          "website_source_indicators": [
+            "SAM"
+          ],
+          "false_positive_flags": [],
+          "procurement_context": "This is a Department of Defense procurement for a custom-developed Battlefield Intelligence Dashboard system, which is a web-based application with interactive features.",
+          "ict_complexity": "Complex"
+        },
+        "input_text_length": 2419,
+        "latency_ms": 3093.6989784240723
+      },
+      "error": null
+    },
+    {
+      "stage": "ict_analysis",
+      "status": "complete",
+      "file": "sample_noncompliant.txt",
+      "result": {
+        "ict_types": {
+          "ICT Products": true,
+          "ICT Services": true,
+          "Electronic Content": true,
+          "Software": true,
+          "Hardware": true,
+          "Support Documentation & Services": true
+        },
+        "ict_confidence_scores": {
+          "ICT Products": 5,
+          "ICT Services": 5,
+          "Electronic Content": 5,
+          "Software": 5,
+          "Hardware": 5,
+          "Support Documentation & Services": 4
+        },
+        "exemptions": {
+          "National Security Exemption": true,
+          "Undue Burden Exemption": false,
+          "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+          "Fundamental Alteration Exception": false,
+          "Federal Contracts Exception": true
+        },
+        "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+        "procurement_context": "SAM",
+        "is_likely_non_ict": false,
+        "ict_complexity": "Complex",
+        "accessibility_risk_level": "High",
+        "false_trigger_detected": false,
+        "false_trigger_types": [],
+        "cots_indicators": [
+          "modern JavaScript frameworks"
+        ],
+        "hardware_components": [
+          "mobile companion application for field commanders (iOS/Android)"
+        ],
+        "software_components": [
+          "browser-based application",
+          "interactive geospatial mapping",
+          "real-time data ingestion pipeline",
+          "custom charting and graphing components",
+          "video feed integration",
+          "PDF report generation"
+        ],
+        "user_interface_requirements": [
+          "interactive mapping",
+          "data visualization charts",
+          "filtered alert feeds",
+          "collaborative annotation workspace"
+        ],
+        "navy_parts_indicators": false,
+        "recommended_508_applicability": true
+      },
+      "llm_interaction": {
+        "stage": "ict_analysis",
+        "method": "analyze_ict_types",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "You are an expert in Section 508 compliance analysis. Perform an enhanced analysis of ICT types and context for the following solicitation.\n\n**ICT TYPES TO EVALUATE**:\n- ICT Products\n- ICT Services\n- Electronic Content\n- Software\n- Hardware\n- Support Documentation & Services\n\n**EXEMPTIONS TO CONSIDER**:\n- National Security Exemption\n- Undue Burden Exemption\n- ICT Functions in Maintenance and Monitoring Spaces Exception\n- Fundamental Alteration Exception\n- Federal Contracts Exception\n\n**ENHANCED CONTEXT ANALYSIS**:\n1. **Procurement source assessment**:\n   - DIBBS: Often Navy parts/components, may not require ICT compliance\n   - NECO: Standard forms, typically non-ICT\n   - SAM: General federal procurements\n2. **ICT vs. Non-ICT distinction**:\n   - True ICT systems: software, websites, digital interfaces, databases\n   - Physical items with incidental software: may or may not be ICT\n   - Simple hardware devices: typically not ICT unless they have user interfaces\n3. **COTS product considerations**:\n   - Commercial products have different compliance expectations\n   - Vendor responsibility vs. government configuration\n4. **False trigger filtering**:\n   - Kaspersky prohibition clauses (security, not ICT procurement)\n   - Administrative software references (submission tools, not procured items)\n\n**SOLICITATION TEXT**:\nSOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n\n\n**ANALYSIS TASK**:\n1. For each ICT Type, determine applicability with confidence scoring\n2. Identify any applicable exemptions with reasoning\n3. Assess procurement context and source implications\n4. Evaluate ICT complexity and accessibility risk level\n5. Detect false triggers and provide filtering recommendations\n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced ICT analysis:\n{\n  \"ict_types\": { \"ICT Products\": boolean, \"ICT Services\": boolean, \"Electronic Content\": boolean, \"Software\": boolean, \"Hardware\": boolean, \"Support Documentation & Services\": boolean },\n  \"ict_confidence_scores\": { \"ICT Products\": float, \"ICT Services\": float, \"Electronic Content\": float, \"Software\": float, \"Hardware\": float, \"Support Documentation & Services\": float },\n  \"exemptions\": { \"National Security Exemption\": boolean, \"Undue Burden Exemption\": boolean, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": boolean, \"Fundamental Alteration Exception\": boolean, \"Federal Contracts Exception\": boolean },\n  \"explanation\": \"Comprehensive 3-5 sentence explanation of ICT assessment\",\n  \"procurement_context\": \"DIBBS/NECO/SAM/PIEE/Unknown\",\n  \"is_likely_non_ict\": boolean,\n  \"ict_complexity\": \"Simple/Medium/Complex\",\n  \"accessibility_risk_level\": \"Low/Medium/High\",\n  \"false_trigger_detected\": boolean,\n  \"false_trigger_types\": [\"kaspersky\", \"admin_software\", etc.],\n  \"cots_indicators\": [\"phrases indicating COTS products\"],\n  \"hardware_components\": [\"list of hardware items identified\"],\n  \"software_components\": [\"list of software items identified\"],\n  \"user_interface_requirements\": [\"interface requirements found\"],\n  \"navy_parts_indicators\": boolean,\n  \"recommended_508_applicability\": boolean\n}\n",
+        "raw_response": "{\"ict_types\": {\"ICT Products\": true, \"ICT Services\": true, \"Electronic Content\": true, \"Software\": true, \"Hardware\": true, \"Support Documentation & Services\": true}, \"ict_confidence_scores\": {\"ICT Products\": 5, \"ICT Services\": 5, \"Electronic Content\": 5, \"Software\": 5, \"Hardware\": 5, \"Support Documentation & Services\": 4}, \"exemptions\": {\"National Security Exemption\": true, \"Undue Burden Exemption\": false, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": false, \"Fundamental Alteration Exception\": false, \"Federal Contracts Exception\": true}, \"explanation\": \"The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.\", \"procurement_context\": \"SAM\", \"is_likely_non_ict\": false, \"ict_complexity\": \"Complex\", \"accessibility_risk_level\": \"High\", \"false_trigger_detected\": false, \"false_trigger_types\": [], \"cots_indicators\": [\"modern JavaScript frameworks\"], \"hardware_components\": [\"mobile companion application for field commanders (iOS/Android)\"], \"software_components\": [\"browser-based application\", \"interactive geospatial mapping\", \"real-time data ingestion pipeline\", \"custom charting and graphing components\", \"video feed integration\", \"PDF report generation\"], \"user_interface_requirements\": [\"interactive mapping\", \"data visualization charts\", \"filtered alert feeds\", \"collaborative annotation workspace\"], \"navy_parts_indicators\": false, \"recommended_508_applicability\": true}",
+        "parsed_result": {
+          "ict_types": {
+            "ICT Products": true,
+            "ICT Services": true,
+            "Electronic Content": true,
+            "Software": true,
+            "Hardware": true,
+            "Support Documentation & Services": true
+          },
+          "ict_confidence_scores": {
+            "ICT Products": 5,
+            "ICT Services": 5,
+            "Electronic Content": 5,
+            "Software": 5,
+            "Hardware": 5,
+            "Support Documentation & Services": 4
+          },
+          "exemptions": {
+            "National Security Exemption": true,
+            "Undue Burden Exemption": false,
+            "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+            "Fundamental Alteration Exception": false,
+            "Federal Contracts Exception": true
+          },
+          "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+          "procurement_context": "SAM",
+          "is_likely_non_ict": false,
+          "ict_complexity": "Complex",
+          "accessibility_risk_level": "High",
+          "false_trigger_detected": false,
+          "false_trigger_types": [],
+          "cots_indicators": [
+            "modern JavaScript frameworks"
+          ],
+          "hardware_components": [
+            "mobile companion application for field commanders (iOS/Android)"
+          ],
+          "software_components": [
+            "browser-based application",
+            "interactive geospatial mapping",
+            "real-time data ingestion pipeline",
+            "custom charting and graphing components",
+            "video feed integration",
+            "PDF report generation"
+          ],
+          "user_interface_requirements": [
+            "interactive mapping",
+            "data visualization charts",
+            "filtered alert feeds",
+            "collaborative annotation workspace"
+          ],
+          "navy_parts_indicators": false,
+          "recommended_508_applicability": true
+        },
+        "input_text_length": 2419,
+        "latency_ms": 4451.834201812744
+      },
+      "error": null
+    },
+    {
+      "stage": "compliance_analysis",
+      "status": "complete",
+      "file": "sample_noncompliant.txt",
+      "result": {
+        "is_discussing_508": true,
+        "compliance_explanation": "The solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content, which require comprehensive Section 508 compliance analysis. However, the pipeline analysis did not find any meaningful matches to specific Section 508 standards, and there is no explicit mention of Section 508 requirements in the document.",
+        "match_strength": 3,
+        "specific_requirements": [],
+        "has_explicit_mention": false,
+        "alternative_regs_found": [
+          "Federal Contracts Exception"
+        ],
+        "false_positive_indicators": [
+          "FAR 52.204-19 (Kaspersky prohibition)",
+          "Administrative submission requirements"
+        ],
+        "procurement_context": "SAM",
+        "is_cots_related": false,
+        "vendor_responsibilities": [],
+        "accessibility_standards_mentioned": [],
+        "recommended_actions": "The solicitation does not appear to adequately address Section 508 accessibility requirements for the ICT components involved. Additional language and specific requirements should be included to ensure the procured system is accessible to individuals with disabilities.",
+        "quality_indicators": "low"
+      },
+      "llm_interaction": {
+        "stage": "compliance_analysis",
+        "method": "analyze_508_compliance",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "You are an expert Section 508 compliance analyst making a FINAL determination.\n\nYou are the last step in an automated analysis pipeline. The previous steps have already:\n1. Assessed whether Section 508 applies to this solicitation\n2. Identified what types of ICT are involved\n3. Used RAG to find sections of the document that match known 508 standards\n4. Had an AI explain and validate each match\n\nBelow is the complete evidence gathered by the pipeline. Use ALL of this evidence to make your final compliance determination.\n\n**IMPORTANT**: A solicitation is COMPLIANT if it includes appropriate Section 508 / accessibility language for the ICT being procured. Do NOT judge the document's own formatting \u2014 judge whether the solicitation CONTENT adequately addresses accessibility.\n\n**FALSE POSITIVE FILTERING**:\n- FAR 52.204-19 (Kaspersky prohibition) is NOT accessibility related\n- Administrative submission requirements are NOT accessibility\n- Focus on substantive accessibility requirements\n\n=== PIPELINE EVIDENCE SUMMARY ===\n\n--- Step 1: Applicability Assessment ---\n508 Applicable: True\nConfidence: 9\nHas explicit 508 mention: False\nExplanation: N/A\n\n--- Step 2: ICT Types Detected ---\n{\n  \"ICT Products\": true,\n  \"ICT Services\": true,\n  \"Electronic Content\": true,\n  \"Software\": true,\n  \"Hardware\": true,\n  \"Support Documentation & Services\": true\n}\nICT Explanation: The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.\n\n--- Step 3: RAG Matches Against 508 Standards ---\nTotal matches found: 0\nMeaningful matches: 0\nMatch strength: Low\nExplicit 508 mentions: 0\n\n--- Meaningful Match Details ---\nNo meaningful matches found.\n\n--- Document Context ---\nWebsite source: SAM\nCOTS product: False\nAlternative accessibility regs: []\nFalse positives filtered: []\n\n\n**SECTION 508 STANDARD (for reference)**:\n5790 Federal Register / Vol. 82, No. 11 / Wednesday, January 18, 2017 / Rules and Regulations ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD 36 CFR Parts 1193 and 1194 RIN 3014\u2013AA37 Information and Communication Technology (ICT) Standards and Guidelines AGENCY: Architectural and Transportation Barriers Compliance Board. ACTION: Final rule. SUMMARY: We, the Architectural and Transportation Barriers Compliance Board (Access Board or Board), are revising and updating, in a single rulemaking, our standards for electronic and information technology developed, procured, maintained, or used by Federal agencies covered by section 508 of the Rehabilitation Act of 1973, as well as our guidelines for telecommunications equipment and customer premises equipment covered by Section 255 of the Communications Act of 1934. The revisions and updates to the section 508-based standards and section 255-based guidelines are intended to ensure that information and communication technology covered by the respective statutes is accessible to and usable by individuals with disabilities. DATES: This final rule is effective March 20, 2017. However, compliance with the section 508-based standards is not required until January 18, 2018. Compliance with the section 255-based guidelines is not required until the guidelines are adopted by the Federal Communications Commission. The incorporation by reference of certain publications listed in the final rule is approved by the Director of the Federal Register as of March 20, 2017. FOR FURTHER INFORMATION CONTACT: Timothy Creagan, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130016 (voice) or (202) 272\u20130074 (TTY). Or Bruce Bailey, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130024 (voice) or (202) 272\u20130070 (TTY) Email addresses: 508@access-board.gov. SUPPLEMENTARY INFORMATION: I. Executive Summary A. Purpose and Legal Authority In this final rule, the Access Board is updating its existing Electronic and Information Technology Accessibility Standards under section 508 of the Rehabilitation Act of 1973, (\u2018\u2018508 Standards\u2019\u2019), as well as our Telecommunications Act Accessibility Guidelines under Section 255 of the Communications Act of 1934 (\u2018\u2018255 Guidelines\u2019\u2019). Given the passage of nearly two decades since their issuance, the existing 508 Standards and 255 Guidelines are in need of a \u2018\u2018refresh\u2019\u2019 in several important respects. This final rule is intended to, among other things, address advances in information and communication technology that have occurred since the guidelines and standards were issued in 1998 and 2000 respectively, harmonize with accessibility standards developed by standards organizations worldwide in recent years, and ensure consistency with the Board\u2019s regulations that have been promulgated since the late 1990s. The Revised 508 Standards and 255 Guidelines support the access needs of individuals with disabilities, \n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced analysis:\n{\n  \"is_discussing_508\": boolean,\n  \"compliance_explanation\": \"Detailed 2-3 sentence explanation referencing pipeline evidence\",\n  \"match_strength\": integer (1-10 rating of specificity and actionability),\n  \"specific_requirements\": [\"list of specific accessibility requirements found\"],\n  \"has_explicit_mention\": boolean,\n  \"alternative_regs_found\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"false_positive_indicators\": [\"kaspersky_clause\", \"admin_language\", etc.],\n  \"procurement_context\": \"DIBBS/NECO/SAM/Unknown\",\n  \"is_cots_related\": boolean,\n  \"vendor_responsibilities\": [\"list of vendor accessibility obligations\"],\n  \"accessibility_standards_mentioned\": [\"WCAG 2.1\", \"Section 508\", etc.],\n  \"recommended_actions\": \"Brief description of needed improvements or confirmation of adequacy\",\n  \"quality_indicators\": [\"high\", \"medium\", \"low\"] assessment\n}\n",
+        "raw_response": "{\"is_discussing_508\": true, \"compliance_explanation\": \"The solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content, which require comprehensive Section 508 compliance analysis. However, the pipeline analysis did not find any meaningful matches to specific Section 508 standards, and there is no explicit mention of Section 508 requirements in the document.\", \"match_strength\": 3, \"specific_requirements\": [], \"has_explicit_mention\": false, \"alternative_regs_found\": [\"Federal Contracts Exception\"], \"false_positive_indicators\": [\"FAR 52.204-19 (Kaspersky prohibition)\", \"Administrative submission requirements\"], \"procurement_context\": \"SAM\", \"is_cots_related\": false, \"vendor_responsibilities\": [], \"accessibility_standards_mentioned\": [], \"recommended_actions\": \"The solicitation does not appear to adequately address Section 508 accessibility requirements for the ICT components involved. Additional language and specific requirements should be included to ensure the procured system is accessible to individuals with disabilities.\", \"quality_indicators\": \"low\"}",
+        "parsed_result": {
+          "is_discussing_508": true,
+          "compliance_explanation": "The solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content, which require comprehensive Section 508 compliance analysis. However, the pipeline analysis did not find any meaningful matches to specific Section 508 standards, and there is no explicit mention of Section 508 requirements in the document.",
+          "match_strength": 3,
+          "specific_requirements": [],
+          "has_explicit_mention": false,
+          "alternative_regs_found": [
+            "Federal Contracts Exception"
+          ],
+          "false_positive_indicators": [
+            "FAR 52.204-19 (Kaspersky prohibition)",
+            "Administrative submission requirements"
+          ],
+          "procurement_context": "SAM",
+          "is_cots_related": false,
+          "vendor_responsibilities": [],
+          "accessibility_standards_mentioned": [],
+          "recommended_actions": "The solicitation does not appear to adequately address Section 508 accessibility requirements for the ICT components involved. Additional language and specific requirements should be included to ensure the procured system is accessible to individuals with disabilities.",
+          "quality_indicators": "low"
+        },
+        "input_text_length": 1251,
+        "latency_ms": 3341.1591053009033
+      },
+      "error": null
+    },
+    {
+      "stage": "recommendations",
+      "status": "complete",
+      "file": "sample_noncompliant.txt",
+      "result": {
+        "items": [
+          "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+          "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+          "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+          "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+          "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+        ]
+      },
+      "llm_interaction": {
+        "stage": "recommendations",
+        "method": "generate_recommendations",
+        "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+        "prompt_text": "You are an expert Section 508 compliance analyst providing enhanced, actionable recommendations for a government solicitation based on comprehensive analysis.\n\n**ENHANCED ANALYSIS SUMMARY**:\n- **ICT Types Identified**: ICT Products, ICT Services, Electronic Content, Software, Hardware, Support Documentation & Services\n- **Current Compliance Status**: Compliant\n- **Vector Matches Found**: 0 (high-quality: 0)\n- **Explicit Section 508 Mention**: False\n- **Alternative Regulations Found**: Federal Contracts Exception\n- **COTS Product Identified**: False\n- **Procurement Context**: SAM\n- **Average Match Quality**: 0/1.0\n- **False Positives Detected**: False\n\n**ENHANCED RECOMMENDATION FRAMEWORK**:\n1. **Quality-Based Recommendations**:\n   - High quality matches: Focus on maintaining and expanding good practices\n   - Low quality matches: Emphasize specificity and actionable requirements\n   - False positives: Clarify actual accessibility vs. administrative requirements\n\n2. **Context-Specific Guidance**:\n   - **COTS Products**: Vendor responsibility, configuration, testing requirements\n   - **DIBBS/Navy Context**: Operational environment, alternative compliance paths\n   - **Alternative Regulations**: Build upon existing accessibility language\n   - **High-Risk ICT**: Comprehensive testing and validation requirements\n\n3. **Procurement-Specific Considerations**:\n   - Contract language improvements\n   - Vendor deliverable specifications\n   - Evaluation criteria enhancements\n   - Post-award compliance monitoring\n\n**TASK**: Generate 4-6 specific, actionable recommendations tailored to the analysis above. Each recommendation should be:\n- Specific to the identified ICT types and compliance gaps\n- Actionable with clear implementation steps\n- Appropriate for the procurement context and quality level\n- Focused on improving accessibility outcomes\n\n**SPECIAL FOCUS AREAS**:\n- **Quality Improvement**: Focus on specific, measurable accessibility requirements\n\n**OUTPUT FORMAT**: Return ONLY a JSON array of recommendation strings:\n[\"Specific recommendation 1...\", \"Specific recommendation 2...\", ...]\n\nEach recommendation should be 1-2 sentences and directly actionable.",
+        "raw_response": "[\"Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.\", \"Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.\", \"Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.\", \"Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.\", \"Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period.\"]",
+        "parsed_result": {
+          "items": [
+            "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+            "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+            "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+            "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+            "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+          ]
+        },
+        "input_text_length": 351,
+        "latency_ms": 3177.0260334014893
+      },
+      "error": null
+    },
+    {
+      "stage": "pipeline_processing",
+      "status": "complete",
+      "file": "sample_noncompliant.txt",
+      "result": {
+        "file_name": "sample_noncompliant.txt",
+        "file_size_mb": 0.0,
+        "creation_date": "2026-03-09",
+        "modification_date": "2026-03-09",
+        "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_2f9e6284-cc58-4c35-b2e4-18ba39061a3b_2cgf3wqp/sample_noncompliant.txt",
+        "is_508_applicable": true,
+        "confidence_score": 9,
+        "key_eit_indicators": [
+          "web-based application",
+          "interactive mapping",
+          "data visualization",
+          "mobile companion application"
+        ],
+        "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+        "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+        "is_physical_only": false,
+        "has_explicit_508_mention": false,
+        "alternative_accessibility_regs": [
+          "Federal Contracts Exception"
+        ],
+        "is_cots_product": false,
+        "website_source": "SAM",
+        "false_positives_filtered": [],
+        "ict_analysis": {
+          "ict_types": {
+            "ICT Products": true,
+            "ICT Services": true,
+            "Electronic Content": true,
+            "Software": true,
+            "Hardware": true,
+            "Support Documentation & Services": true
+          },
+          "ict_confidence_scores": {
+            "ICT Products": 5,
+            "ICT Services": 5,
+            "Electronic Content": 5,
+            "Software": 5,
+            "Hardware": 5,
+            "Support Documentation & Services": 4
+          },
+          "exemptions": {
+            "National Security Exemption": true,
+            "Undue Burden Exemption": false,
+            "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+            "Fundamental Alteration Exception": false,
+            "Federal Contracts Exception": true
+          },
+          "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+          "procurement_context": "SAM",
+          "is_likely_non_ict": false,
+          "ict_complexity": "Complex",
+          "accessibility_risk_level": "High",
+          "false_trigger_detected": false,
+          "false_trigger_types": [],
+          "cots_indicators": [
+            "modern JavaScript frameworks"
+          ],
+          "hardware_components": [
+            "mobile companion application for field commanders (iOS/Android)"
+          ],
+          "software_components": [
+            "browser-based application",
+            "interactive geospatial mapping",
+            "real-time data ingestion pipeline",
+            "custom charting and graphing components",
+            "video feed integration",
+            "PDF report generation"
+          ],
+          "user_interface_requirements": [
+            "interactive mapping",
+            "data visualization charts",
+            "filtered alert feeds",
+            "collaborative annotation workspace"
+          ],
+          "navy_parts_indicators": false,
+          "recommended_508_applicability": true
+        },
+        "ict_explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+        "matches_found": 0,
+        "matches": [],
+        "match_strength": 3,
+        "vector_match_strength": "Low",
+        "key_standards": [],
+        "is_discussing_508": true,
+        "compliance_explanation": "Compliant - Alternative accessibility regulations found: Federal Contracts Exception",
+        "is_compliant": true,
+        "compliance_details": {
+          "has_explicit_508_mention": false,
+          "has_alternative_regs": true,
+          "alternative_regs_found": [
+            "Federal Contracts Exception"
+          ],
+          "is_cots_product": false,
+          "website_source": "SAM",
+          "false_positives_filtered": [],
+          "llm_match_strength": 3,
+          "vector_matches": 0,
+          "is_discussing_accessibility": true,
+          "average_match_quality": 0.0,
+          "high_quality_matches": 0,
+          "has_validated_meaningful_match": false,
+          "meaningful_matches_count": 0,
+          "high_quality_meaningful_matches_count": 0,
+          "explicit_accessibility_matches_count": 0,
+          "compliance_language_matches_count": 0,
+          "applicability_conflict_detected": true,
+          "applicability_resolution_method": "no_matches_detected",
+          "applicability_override_reason": "File-level assessment says applicable but vector matching found no supporting evidence",
+          "compliance_conflict_detected": false,
+          "compliance_resolution_method": "standard_logic",
+          "compliance_decision_reasoning": "Alternative accessibility regulations identified",
+          "original_is_508_applicable": true,
+          "original_applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements."
+        },
+        "recommendations": [
+          "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+          "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+          "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+          "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+          "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+        ],
+        "file_quality_metrics": {
+          "total_matches": 0,
+          "average_match_quality": 0.0,
+          "high_quality_matches_count": 0,
+          "meaningful_matches_ratio": 0.0,
+          "false_positive_matches_filtered": 0,
+          "explicit_mentions_count": 0,
+          "compliance_language_count": 0,
+          "average_ict_relevance": 0.0
+        },
+        "processing_stats": {
+          "total_chunks_processed": 8,
+          "chunks_filtered_out": 0,
+          "filtering_efficiency_ratio": 1.0,
+          "processing_time_ms": 403,
+          "average_match_quality": 0.0,
+          "high_quality_matches_count": 0,
+          "meaningful_matches_ratio": 0.0
+        },
+        "match_summary_stats": {
+          "total_matches": 0,
+          "quality_distribution": {},
+          "category_distribution": {},
+          "false_positive_analysis": {},
+          "processing_efficiency": {
+            "total_chunks_processed": 8,
+            "chunks_filtered_out": 0,
+            "filtering_efficiency_ratio": 1.0,
+            "average_match_quality": 0.0,
+            "high_quality_matches_count": 0,
+            "meaningful_matches_ratio": 0.0,
+            "processing_time_ms": 403
+          }
+        },
+        "overall_compliance_score": {
+          "overall_score": 0.0,
+          "confidence": "low",
+          "assessment": "no_matches_found"
+        },
+        "full_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n",
+        "filtered_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n"
+      },
+      "llm_interaction": null,
+      "error": null
+    }
+  ],
+  "results": {
+    "run_id": "2c4da533-289f-4a32-ae8b-d88fd36de3cc",
+    "solicitation_id": "2f9e6284-cc58-4c35-b2e4-18ba39061a3b",
+    "status": "complete",
+    "files": [
+      {
+        "file_name": "sample_noncompliant.txt",
+        "stages": [
+          {
+            "stage": "document_loading",
+            "status": "complete",
+            "result": {
+              "text_length": 2419,
+              "metadata": {
+                "file_name": "sample_noncompliant.txt",
+                "file_size_mb": 0.0,
+                "creation_date": "2026-03-09",
+                "modification_date": "2026-03-09",
+                "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_2f9e6284-cc58-4c35-b2e4-18ba39061a3b_2cgf3wqp/sample_noncompliant.txt"
+              },
+              "full_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n"
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "applicability_analysis",
+            "status": "complete",
+            "result": {
+              "is_508_applicable": true,
+              "confidence_score": 9,
+              "key_eit_indicators": [
+                "web-based application",
+                "interactive mapping",
+                "data visualization",
+                "mobile companion application"
+              ],
+              "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+              "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+              "is_physical_only": false,
+              "has_explicit_508_mention": false,
+              "alternative_accessibility_regs": [],
+              "is_cots_product": false,
+              "website_source_indicators": [
+                "SAM"
+              ],
+              "false_positive_flags": [],
+              "procurement_context": "This is a Department of Defense procurement for a custom-developed Battlefield Intelligence Dashboard system, which is a web-based application with interactive features.",
+              "ict_complexity": "Complex"
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "ict_analysis",
+            "status": "complete",
+            "result": {
+              "ict_types": {
+                "ICT Products": true,
+                "ICT Services": true,
+                "Electronic Content": true,
+                "Software": true,
+                "Hardware": true,
+                "Support Documentation & Services": true
+              },
+              "ict_confidence_scores": {
+                "ICT Products": 5,
+                "ICT Services": 5,
+                "Electronic Content": 5,
+                "Software": 5,
+                "Hardware": 5,
+                "Support Documentation & Services": 4
+              },
+              "exemptions": {
+                "National Security Exemption": true,
+                "Undue Burden Exemption": false,
+                "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+                "Fundamental Alteration Exception": false,
+                "Federal Contracts Exception": true
+              },
+              "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+              "procurement_context": "SAM",
+              "is_likely_non_ict": false,
+              "ict_complexity": "Complex",
+              "accessibility_risk_level": "High",
+              "false_trigger_detected": false,
+              "false_trigger_types": [],
+              "cots_indicators": [
+                "modern JavaScript frameworks"
+              ],
+              "hardware_components": [
+                "mobile companion application for field commanders (iOS/Android)"
+              ],
+              "software_components": [
+                "browser-based application",
+                "interactive geospatial mapping",
+                "real-time data ingestion pipeline",
+                "custom charting and graphing components",
+                "video feed integration",
+                "PDF report generation"
+              ],
+              "user_interface_requirements": [
+                "interactive mapping",
+                "data visualization charts",
+                "filtered alert feeds",
+                "collaborative annotation workspace"
+              ],
+              "navy_parts_indicators": false,
+              "recommended_508_applicability": true
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "compliance_analysis",
+            "status": "complete",
+            "result": {
+              "is_discussing_508": true,
+              "compliance_explanation": "The solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content, which require comprehensive Section 508 compliance analysis. However, the pipeline analysis did not find any meaningful matches to specific Section 508 standards, and there is no explicit mention of Section 508 requirements in the document.",
+              "match_strength": 3,
+              "specific_requirements": [],
+              "has_explicit_mention": false,
+              "alternative_regs_found": [
+                "Federal Contracts Exception"
+              ],
+              "false_positive_indicators": [
+                "FAR 52.204-19 (Kaspersky prohibition)",
+                "Administrative submission requirements"
+              ],
+              "procurement_context": "SAM",
+              "is_cots_related": false,
+              "vendor_responsibilities": [],
+              "accessibility_standards_mentioned": [],
+              "recommended_actions": "The solicitation does not appear to adequately address Section 508 accessibility requirements for the ICT components involved. Additional language and specific requirements should be included to ensure the procured system is accessible to individuals with disabilities.",
+              "quality_indicators": "low"
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "recommendations",
+            "status": "complete",
+            "result": {
+              "items": [
+                "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+                "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+                "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+                "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+                "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+              ]
+            },
+            "duration_ms": 0.0
+          },
+          {
+            "stage": "pipeline_processing",
+            "status": "complete",
+            "result": {
+              "file_name": "sample_noncompliant.txt",
+              "file_size_mb": 0.0,
+              "creation_date": "2026-03-09",
+              "modification_date": "2026-03-09",
+              "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_2f9e6284-cc58-4c35-b2e4-18ba39061a3b_2cgf3wqp/sample_noncompliant.txt",
+              "is_508_applicable": true,
+              "confidence_score": 9,
+              "key_eit_indicators": [
+                "web-based application",
+                "interactive mapping",
+                "data visualization",
+                "mobile companion application"
+              ],
+              "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+              "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+              "is_physical_only": false,
+              "has_explicit_508_mention": false,
+              "alternative_accessibility_regs": [
+                "Federal Contracts Exception"
+              ],
+              "is_cots_product": false,
+              "website_source": "SAM",
+              "false_positives_filtered": [],
+              "ict_analysis": {
+                "ict_types": {
+                  "ICT Products": true,
+                  "ICT Services": true,
+                  "Electronic Content": true,
+                  "Software": true,
+                  "Hardware": true,
+                  "Support Documentation & Services": true
+                },
+                "ict_confidence_scores": {
+                  "ICT Products": 5,
+                  "ICT Services": 5,
+                  "Electronic Content": 5,
+                  "Software": 5,
+                  "Hardware": 5,
+                  "Support Documentation & Services": 4
+                },
+                "exemptions": {
+                  "National Security Exemption": true,
+                  "Undue Burden Exemption": false,
+                  "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+                  "Fundamental Alteration Exception": false,
+                  "Federal Contracts Exception": true
+                },
+                "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+                "procurement_context": "SAM",
+                "is_likely_non_ict": false,
+                "ict_complexity": "Complex",
+                "accessibility_risk_level": "High",
+                "false_trigger_detected": false,
+                "false_trigger_types": [],
+                "cots_indicators": [
+                  "modern JavaScript frameworks"
+                ],
+                "hardware_components": [
+                  "mobile companion application for field commanders (iOS/Android)"
+                ],
+                "software_components": [
+                  "browser-based application",
+                  "interactive geospatial mapping",
+                  "real-time data ingestion pipeline",
+                  "custom charting and graphing components",
+                  "video feed integration",
+                  "PDF report generation"
+                ],
+                "user_interface_requirements": [
+                  "interactive mapping",
+                  "data visualization charts",
+                  "filtered alert feeds",
+                  "collaborative annotation workspace"
+                ],
+                "navy_parts_indicators": false,
+                "recommended_508_applicability": true
+              },
+              "ict_explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+              "matches_found": 0,
+              "matches": [],
+              "match_strength": 3,
+              "vector_match_strength": "Low",
+              "key_standards": [],
+              "is_discussing_508": true,
+              "compliance_explanation": "Compliant - Alternative accessibility regulations found: Federal Contracts Exception",
+              "is_compliant": true,
+              "compliance_details": {
+                "has_explicit_508_mention": false,
+                "has_alternative_regs": true,
+                "alternative_regs_found": [
+                  "Federal Contracts Exception"
+                ],
+                "is_cots_product": false,
+                "website_source": "SAM",
+                "false_positives_filtered": [],
+                "llm_match_strength": 3,
+                "vector_matches": 0,
+                "is_discussing_accessibility": true,
+                "average_match_quality": 0.0,
+                "high_quality_matches": 0,
+                "has_validated_meaningful_match": false,
+                "meaningful_matches_count": 0,
+                "high_quality_meaningful_matches_count": 0,
+                "explicit_accessibility_matches_count": 0,
+                "compliance_language_matches_count": 0,
+                "applicability_conflict_detected": true,
+                "applicability_resolution_method": "no_matches_detected",
+                "applicability_override_reason": "File-level assessment says applicable but vector matching found no supporting evidence",
+                "compliance_conflict_detected": false,
+                "compliance_resolution_method": "standard_logic",
+                "compliance_decision_reasoning": "Alternative accessibility regulations identified",
+                "original_is_508_applicable": true,
+                "original_applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements."
+              },
+              "recommendations": [
+                "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+                "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+                "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+                "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+                "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+              ],
+              "file_quality_metrics": {
+                "total_matches": 0,
+                "average_match_quality": 0.0,
+                "high_quality_matches_count": 0,
+                "meaningful_matches_ratio": 0.0,
+                "false_positive_matches_filtered": 0,
+                "explicit_mentions_count": 0,
+                "compliance_language_count": 0,
+                "average_ict_relevance": 0.0
+              },
+              "processing_stats": {
+                "total_chunks_processed": 8,
+                "chunks_filtered_out": 0,
+                "filtering_efficiency_ratio": 1.0,
+                "processing_time_ms": 403,
+                "average_match_quality": 0.0,
+                "high_quality_matches_count": 0,
+                "meaningful_matches_ratio": 0.0
+              },
+              "match_summary_stats": {
+                "total_matches": 0,
+                "quality_distribution": {},
+                "category_distribution": {},
+                "false_positive_analysis": {},
+                "processing_efficiency": {
+                  "total_chunks_processed": 8,
+                  "chunks_filtered_out": 0,
+                  "filtering_efficiency_ratio": 1.0,
+                  "average_match_quality": 0.0,
+                  "high_quality_matches_count": 0,
+                  "meaningful_matches_ratio": 0.0,
+                  "processing_time_ms": 403
+                }
+              },
+              "overall_compliance_score": {
+                "overall_score": 0.0,
+                "confidence": "low",
+                "assessment": "no_matches_found"
+              },
+              "full_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n",
+              "filtered_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n"
+            },
+            "duration_ms": 0.0
+          }
+        ],
+        "final_result": {
+          "file_name": "sample_noncompliant.txt",
+          "file_size_mb": 0.0,
+          "creation_date": "2026-03-09",
+          "modification_date": "2026-03-09",
+          "path": "/var/folders/rj/_cndyj6n4wv2d7lrdjxvnd6w0000gn/T/eval_ui_2f9e6284-cc58-4c35-b2e4-18ba39061a3b_2cgf3wqp/sample_noncompliant.txt",
+          "is_508_applicable": true,
+          "confidence_score": 9,
+          "key_eit_indicators": [
+            "web-based application",
+            "interactive mapping",
+            "data visualization",
+            "mobile companion application"
+          ],
+          "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+          "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+          "is_physical_only": false,
+          "has_explicit_508_mention": false,
+          "alternative_accessibility_regs": [
+            "Federal Contracts Exception"
+          ],
+          "is_cots_product": false,
+          "website_source": "SAM",
+          "false_positives_filtered": [],
+          "ict_analysis": {
+            "ict_types": {
+              "ICT Products": true,
+              "ICT Services": true,
+              "Electronic Content": true,
+              "Software": true,
+              "Hardware": true,
+              "Support Documentation & Services": true
+            },
+            "ict_confidence_scores": {
+              "ICT Products": 5,
+              "ICT Services": 5,
+              "Electronic Content": 5,
+              "Software": 5,
+              "Hardware": 5,
+              "Support Documentation & Services": 4
+            },
+            "exemptions": {
+              "National Security Exemption": true,
+              "Undue Burden Exemption": false,
+              "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+              "Fundamental Alteration Exception": false,
+              "Federal Contracts Exception": true
+            },
+            "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+            "procurement_context": "SAM",
+            "is_likely_non_ict": false,
+            "ict_complexity": "Complex",
+            "accessibility_risk_level": "High",
+            "false_trigger_detected": false,
+            "false_trigger_types": [],
+            "cots_indicators": [
+              "modern JavaScript frameworks"
+            ],
+            "hardware_components": [
+              "mobile companion application for field commanders (iOS/Android)"
+            ],
+            "software_components": [
+              "browser-based application",
+              "interactive geospatial mapping",
+              "real-time data ingestion pipeline",
+              "custom charting and graphing components",
+              "video feed integration",
+              "PDF report generation"
+            ],
+            "user_interface_requirements": [
+              "interactive mapping",
+              "data visualization charts",
+              "filtered alert feeds",
+              "collaborative annotation workspace"
+            ],
+            "navy_parts_indicators": false,
+            "recommended_508_applicability": true
+          },
+          "ict_explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+          "matches_found": 0,
+          "matches": [],
+          "match_strength": 3,
+          "vector_match_strength": "Low",
+          "key_standards": [],
+          "is_discussing_508": true,
+          "compliance_explanation": "Compliant - Alternative accessibility regulations found: Federal Contracts Exception",
+          "is_compliant": true,
+          "compliance_details": {
+            "has_explicit_508_mention": false,
+            "has_alternative_regs": true,
+            "alternative_regs_found": [
+              "Federal Contracts Exception"
+            ],
+            "is_cots_product": false,
+            "website_source": "SAM",
+            "false_positives_filtered": [],
+            "llm_match_strength": 3,
+            "vector_matches": 0,
+            "is_discussing_accessibility": true,
+            "average_match_quality": 0.0,
+            "high_quality_matches": 0,
+            "has_validated_meaningful_match": false,
+            "meaningful_matches_count": 0,
+            "high_quality_meaningful_matches_count": 0,
+            "explicit_accessibility_matches_count": 0,
+            "compliance_language_matches_count": 0,
+            "applicability_conflict_detected": true,
+            "applicability_resolution_method": "no_matches_detected",
+            "applicability_override_reason": "File-level assessment says applicable but vector matching found no supporting evidence",
+            "compliance_conflict_detected": false,
+            "compliance_resolution_method": "standard_logic",
+            "compliance_decision_reasoning": "Alternative accessibility regulations identified",
+            "original_is_508_applicable": true,
+            "original_applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements."
+          },
+          "recommendations": [
+            "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+            "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+            "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+            "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+            "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+          ],
+          "file_quality_metrics": {
+            "total_matches": 0,
+            "average_match_quality": 0.0,
+            "high_quality_matches_count": 0,
+            "meaningful_matches_ratio": 0.0,
+            "false_positive_matches_filtered": 0,
+            "explicit_mentions_count": 0,
+            "compliance_language_count": 0,
+            "average_ict_relevance": 0.0
+          },
+          "processing_stats": {
+            "total_chunks_processed": 8,
+            "chunks_filtered_out": 0,
+            "filtering_efficiency_ratio": 1.0,
+            "processing_time_ms": 403,
+            "average_match_quality": 0.0,
+            "high_quality_matches_count": 0,
+            "meaningful_matches_ratio": 0.0
+          },
+          "match_summary_stats": {
+            "total_matches": 0,
+            "quality_distribution": {},
+            "category_distribution": {},
+            "false_positive_analysis": {},
+            "processing_efficiency": {
+              "total_chunks_processed": 8,
+              "chunks_filtered_out": 0,
+              "filtering_efficiency_ratio": 1.0,
+              "average_match_quality": 0.0,
+              "high_quality_matches_count": 0,
+              "meaningful_matches_ratio": 0.0,
+              "processing_time_ms": 403
+            }
+          },
+          "overall_compliance_score": {
+            "overall_score": 0.0,
+            "confidence": "low",
+            "assessment": "no_matches_found"
+          },
+          "full_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n",
+          "filtered_text": "SOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n"
+        },
+        "llm_interactions": [
+          {
+            "stage": "applicability_analysis",
+            "method": "assess_508_applicability",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "\nYou are an expert federal solicitation analyst with enhanced Section 508 compliance expertise. \n\n**PRIMARY TASK**: Determine whether the **actual product or service being procured** (not the submission process) is subject to Section 508 accessibility requirements.\n\n**ENHANCED ANALYSIS FRAMEWORK**:\n\n\u274c **COMPLETELY IGNORE (False Positives)**:\n- Quote submission formats (Word, Excel, PDF, submission portals)\n- Administrative submission requirements and deadlines\n- Contract vehicles, CLINs, evaluation factors, generic FAR clauses\n- Kaspersky prohibition clauses (FAR 52.204-19) - these are security, not accessibility\n- Standard contract boilerplate language\n\n\u2705 **FOCUS ON (True Indicators)**:\n- The actual item/service being purchased (software, hardware, training, systems)\n- Whether it includes Electronic & Information Technology (EIT) used by people\n- Digital interfaces, embedded software, or user-facing technology\n- Web portals, applications, databases, or interactive systems\n- Training or services related to accessible technology\n\n**ENHANCED CONTEXT AWARENESS**:\n- **DIBBS procurements**: Often Navy parts/components - assess if they have digital interfaces\n- **NECO procurements**: Standard forms - typically not subject to 508\n- **SAM procurements**: General federal - apply standard 508 analysis\n- **COTS products**: Commercial items may have different compliance expectations\n\n**SPECIAL CONSIDERATIONS**:\n- Simple peripheral devices (headsets, keyboards, mice) with NO embedded digital interface = NOT subject to 508\n- Hardware WITH embedded software/displays/menus = MAY be subject to 508\n- Any web-based system, software application, or digital platform = LIKELY subject to 508\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 DOCUMENT (truncated to 15 kB) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nSOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n**OUTPUT FORMAT**: Return ONLY this JSON schema with enhanced fields:\n\n{\n  \"is_508_applicable\": true/false,\n  \"confidence_score\": 1-10,\n  \"key_eit_indicators\": [\"specific technology keywords found\"],\n  \"applicability_explanation\": \"2-3 sentences explaining decision (NO mention of submission formats)\",\n  \"accessibility_considerations\": \"Specific accessibility features needed or 'None' if not applicable\",\n  \"is_physical_only\": true/false,\n  \"has_explicit_508_mention\": true/false,\n  \"alternative_accessibility_regs\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"is_cots_product\": true/false,\n  \"website_source_indicators\": [\"DIBBS\", \"NECO\", \"SAM\", \"PIEE\", \"Unknown\"],\n  \"false_positive_flags\": [\"admin_format_reference\", \"kaspersky_clause\", etc.],\n  \"procurement_context\": \"Brief context about type of procurement\",\n  \"ict_complexity\": \"Simple/Medium/Complex\"\n}\n",
+            "raw_response": "{\"is_508_applicable\": true, \"confidence_score\": 9, \"key_eit_indicators\": [\"web-based application\", \"interactive mapping\", \"data visualization\", \"mobile companion application\"], \"applicability_explanation\": \"The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.\", \"accessibility_considerations\": \"The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.\", \"is_physical_only\": false, \"has_explicit_508_mention\": false, \"alternative_accessibility_regs\": [], \"is_cots_product\": false, \"website_source_indicators\": [\"SAM\"], \"false_positive_flags\": [], \"procurement_context\": \"This is a Department of Defense procurement for a custom-developed Battlefield Intelligence Dashboard system, which is a web-based application with interactive features.\", \"ict_complexity\": \"Complex\"}",
+            "parsed_result": {
+              "is_508_applicable": true,
+              "confidence_score": 9,
+              "key_eit_indicators": [
+                "web-based application",
+                "interactive mapping",
+                "data visualization",
+                "mobile companion application"
+              ],
+              "applicability_explanation": "The Battlefield Intelligence Dashboard (BID) system is a web-based application with interactive mapping, data visualization, and a mobile companion app, which are all considered Electronic and Information Technology (EIT) subject to Section 508 accessibility requirements.",
+              "accessibility_considerations": "The system should be designed to be accessible to users with disabilities, including providing alternative text for images, ensuring keyboard navigation, and supporting screen readers.",
+              "is_physical_only": false,
+              "has_explicit_508_mention": false,
+              "alternative_accessibility_regs": [],
+              "is_cots_product": false,
+              "website_source_indicators": [
+                "SAM"
+              ],
+              "false_positive_flags": [],
+              "procurement_context": "This is a Department of Defense procurement for a custom-developed Battlefield Intelligence Dashboard system, which is a web-based application with interactive features.",
+              "ict_complexity": "Complex"
+            },
+            "input_text_length": 2419,
+            "latency_ms": 3093.6989784240723
+          },
+          {
+            "stage": "ict_analysis",
+            "method": "analyze_ict_types",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "You are an expert in Section 508 compliance analysis. Perform an enhanced analysis of ICT types and context for the following solicitation.\n\n**ICT TYPES TO EVALUATE**:\n- ICT Products\n- ICT Services\n- Electronic Content\n- Software\n- Hardware\n- Support Documentation & Services\n\n**EXEMPTIONS TO CONSIDER**:\n- National Security Exemption\n- Undue Burden Exemption\n- ICT Functions in Maintenance and Monitoring Spaces Exception\n- Fundamental Alteration Exception\n- Federal Contracts Exception\n\n**ENHANCED CONTEXT ANALYSIS**:\n1. **Procurement source assessment**:\n   - DIBBS: Often Navy parts/components, may not require ICT compliance\n   - NECO: Standard forms, typically non-ICT\n   - SAM: General federal procurements\n2. **ICT vs. Non-ICT distinction**:\n   - True ICT systems: software, websites, digital interfaces, databases\n   - Physical items with incidental software: may or may not be ICT\n   - Simple hardware devices: typically not ICT unless they have user interfaces\n3. **COTS product considerations**:\n   - Commercial products have different compliance expectations\n   - Vendor responsibility vs. government configuration\n4. **False trigger filtering**:\n   - Kaspersky prohibition clauses (security, not ICT procurement)\n   - Administrative software references (submission tools, not procured items)\n\n**SOLICITATION TEXT**:\nSOLICITATION NUMBER: DOD-2025-IT-4892\nTITLE: Battlefield Intelligence Dashboard Development\nAGENCY: Department of Defense \u2013 Defense Intelligence Agency\nDATE ISSUED: February 15, 2025\n\nSECTION 1 \u2013 PURPOSE AND SCOPE\n\nThe Defense Intelligence Agency (DIA) requires a contractor to develop a new Battlefield Intelligence Dashboard (BID) system. This web-based application will aggregate intelligence feeds from multiple classified and unclassified sources and present real-time situational awareness data to military analysts and decision-makers.\n\nThe system shall include interactive mapping, data visualization charts, filtered alert feeds, and a collaborative annotation workspace used by over 500 analysts across CONUS and OCONUS facilities.\n\nSECTION 2 \u2013 TECHNICAL REQUIREMENTS\n\n2.1 The contractor shall develop a browser-based application using modern JavaScript frameworks with the following features:\n  (a) Interactive geospatial mapping with layered intelligence overlays\n  (b) Real-time data ingestion pipeline from 12+ intelligence feeds\n  (c) Custom charting and graphing components for trend analysis\n  (d) Video feed integration from drone and satellite sources\n  (e) PDF report generation with embedded charts and maps\n  (f) Mobile companion application for field commanders (iOS/Android)\n\n2.2 The system shall support Role-Based Access Control (RBAC) with CAC/PKI authentication.\n\n2.3 All deployments shall use containerized microservices on the DoD IL5 cloud environment.\n\nSECTION 3 \u2013 SECURITY REQUIREMENTS\n\n3.1 The contractor shall comply with NIST SP 800-53 Rev 5 security controls.\n3.2 All data at rest shall be encrypted using FIPS 140-2 validated modules.\n3.3 The system shall undergo Authority to Operate (ATO) review prior to deployment.\n\nSECTION 4 \u2013 DELIVERY AND MILESTONES\n\n4.1 Phase 1 \u2013 Requirements and Design (60 days)\n4.2 Phase 2 \u2013 Core Development (180 days)\n4.3 Phase 3 \u2013 Testing and ATO (90 days)\n4.4 Phase 4 \u2013 Deployment and Training (30 days)\n\nSECTION 5 \u2013 EVALUATION CRITERIA\n\n5.1 Technical Approach and Architecture (40%)\n5.2 Past Performance on Similar DoD Systems (30%)\n5.3 Key Personnel Qualifications (15%)\n5.4 Price (15%)\n\nSECTION 6 \u2013 APPLICABLE CLAUSES\n\nFAR 52.204-21 \u2013 Basic Safeguarding of Covered Contractor Information Systems\nDFARS 252.204-7012 \u2013 Safeguarding Covered Defense Information\nFAR 52.212-4 \u2013 Contract Terms and Conditions\u2014Commercial Products and Commercial Services\n\n\n**ANALYSIS TASK**:\n1. For each ICT Type, determine applicability with confidence scoring\n2. Identify any applicable exemptions with reasoning\n3. Assess procurement context and source implications\n4. Evaluate ICT complexity and accessibility risk level\n5. Detect false triggers and provide filtering recommendations\n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced ICT analysis:\n{\n  \"ict_types\": { \"ICT Products\": boolean, \"ICT Services\": boolean, \"Electronic Content\": boolean, \"Software\": boolean, \"Hardware\": boolean, \"Support Documentation & Services\": boolean },\n  \"ict_confidence_scores\": { \"ICT Products\": float, \"ICT Services\": float, \"Electronic Content\": float, \"Software\": float, \"Hardware\": float, \"Support Documentation & Services\": float },\n  \"exemptions\": { \"National Security Exemption\": boolean, \"Undue Burden Exemption\": boolean, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": boolean, \"Fundamental Alteration Exception\": boolean, \"Federal Contracts Exception\": boolean },\n  \"explanation\": \"Comprehensive 3-5 sentence explanation of ICT assessment\",\n  \"procurement_context\": \"DIBBS/NECO/SAM/PIEE/Unknown\",\n  \"is_likely_non_ict\": boolean,\n  \"ict_complexity\": \"Simple/Medium/Complex\",\n  \"accessibility_risk_level\": \"Low/Medium/High\",\n  \"false_trigger_detected\": boolean,\n  \"false_trigger_types\": [\"kaspersky\", \"admin_software\", etc.],\n  \"cots_indicators\": [\"phrases indicating COTS products\"],\n  \"hardware_components\": [\"list of hardware items identified\"],\n  \"software_components\": [\"list of software items identified\"],\n  \"user_interface_requirements\": [\"interface requirements found\"],\n  \"navy_parts_indicators\": boolean,\n  \"recommended_508_applicability\": boolean\n}\n",
+            "raw_response": "{\"ict_types\": {\"ICT Products\": true, \"ICT Services\": true, \"Electronic Content\": true, \"Software\": true, \"Hardware\": true, \"Support Documentation & Services\": true}, \"ict_confidence_scores\": {\"ICT Products\": 5, \"ICT Services\": 5, \"Electronic Content\": 5, \"Software\": 5, \"Hardware\": 5, \"Support Documentation & Services\": 4}, \"exemptions\": {\"National Security Exemption\": true, \"Undue Burden Exemption\": false, \"ICT Functions in Maintenance and Monitoring Spaces Exception\": false, \"Fundamental Alteration Exception\": false, \"Federal Contracts Exception\": true}, \"explanation\": \"The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.\", \"procurement_context\": \"SAM\", \"is_likely_non_ict\": false, \"ict_complexity\": \"Complex\", \"accessibility_risk_level\": \"High\", \"false_trigger_detected\": false, \"false_trigger_types\": [], \"cots_indicators\": [\"modern JavaScript frameworks\"], \"hardware_components\": [\"mobile companion application for field commanders (iOS/Android)\"], \"software_components\": [\"browser-based application\", \"interactive geospatial mapping\", \"real-time data ingestion pipeline\", \"custom charting and graphing components\", \"video feed integration\", \"PDF report generation\"], \"user_interface_requirements\": [\"interactive mapping\", \"data visualization charts\", \"filtered alert feeds\", \"collaborative annotation workspace\"], \"navy_parts_indicators\": false, \"recommended_508_applicability\": true}",
+            "parsed_result": {
+              "ict_types": {
+                "ICT Products": true,
+                "ICT Services": true,
+                "Electronic Content": true,
+                "Software": true,
+                "Hardware": true,
+                "Support Documentation & Services": true
+              },
+              "ict_confidence_scores": {
+                "ICT Products": 5,
+                "ICT Services": 5,
+                "Electronic Content": 5,
+                "Software": 5,
+                "Hardware": 5,
+                "Support Documentation & Services": 4
+              },
+              "exemptions": {
+                "National Security Exemption": true,
+                "Undue Burden Exemption": false,
+                "ICT Functions in Maintenance and Monitoring Spaces Exception": false,
+                "Fundamental Alteration Exception": false,
+                "Federal Contracts Exception": true
+              },
+              "explanation": "The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.",
+              "procurement_context": "SAM",
+              "is_likely_non_ict": false,
+              "ict_complexity": "Complex",
+              "accessibility_risk_level": "High",
+              "false_trigger_detected": false,
+              "false_trigger_types": [],
+              "cots_indicators": [
+                "modern JavaScript frameworks"
+              ],
+              "hardware_components": [
+                "mobile companion application for field commanders (iOS/Android)"
+              ],
+              "software_components": [
+                "browser-based application",
+                "interactive geospatial mapping",
+                "real-time data ingestion pipeline",
+                "custom charting and graphing components",
+                "video feed integration",
+                "PDF report generation"
+              ],
+              "user_interface_requirements": [
+                "interactive mapping",
+                "data visualization charts",
+                "filtered alert feeds",
+                "collaborative annotation workspace"
+              ],
+              "navy_parts_indicators": false,
+              "recommended_508_applicability": true
+            },
+            "input_text_length": 2419,
+            "latency_ms": 4451.834201812744
+          },
+          {
+            "stage": "compliance_analysis",
+            "method": "analyze_508_compliance",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "You are an expert Section 508 compliance analyst making a FINAL determination.\n\nYou are the last step in an automated analysis pipeline. The previous steps have already:\n1. Assessed whether Section 508 applies to this solicitation\n2. Identified what types of ICT are involved\n3. Used RAG to find sections of the document that match known 508 standards\n4. Had an AI explain and validate each match\n\nBelow is the complete evidence gathered by the pipeline. Use ALL of this evidence to make your final compliance determination.\n\n**IMPORTANT**: A solicitation is COMPLIANT if it includes appropriate Section 508 / accessibility language for the ICT being procured. Do NOT judge the document's own formatting \u2014 judge whether the solicitation CONTENT adequately addresses accessibility.\n\n**FALSE POSITIVE FILTERING**:\n- FAR 52.204-19 (Kaspersky prohibition) is NOT accessibility related\n- Administrative submission requirements are NOT accessibility\n- Focus on substantive accessibility requirements\n\n=== PIPELINE EVIDENCE SUMMARY ===\n\n--- Step 1: Applicability Assessment ---\n508 Applicable: True\nConfidence: 9\nHas explicit 508 mention: False\nExplanation: N/A\n\n--- Step 2: ICT Types Detected ---\n{\n  \"ICT Products\": true,\n  \"ICT Services\": true,\n  \"Electronic Content\": true,\n  \"Software\": true,\n  \"Hardware\": true,\n  \"Support Documentation & Services\": true\n}\nICT Explanation: The Battlefield Intelligence Dashboard (BID) system described in the solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content. The system is intended for use by military analysts and decision-makers, which suggests a potential national security exemption. Additionally, as a federal contract, the Federal Contracts Exception may apply. Overall, this solicitation requires a comprehensive Section 508 compliance analysis due to the complex nature of the ICT components involved.\n\n--- Step 3: RAG Matches Against 508 Standards ---\nTotal matches found: 0\nMeaningful matches: 0\nMatch strength: Low\nExplicit 508 mentions: 0\n\n--- Meaningful Match Details ---\nNo meaningful matches found.\n\n--- Document Context ---\nWebsite source: SAM\nCOTS product: False\nAlternative accessibility regs: []\nFalse positives filtered: []\n\n\n**SECTION 508 STANDARD (for reference)**:\n5790 Federal Register / Vol. 82, No. 11 / Wednesday, January 18, 2017 / Rules and Regulations ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD 36 CFR Parts 1193 and 1194 RIN 3014\u2013AA37 Information and Communication Technology (ICT) Standards and Guidelines AGENCY: Architectural and Transportation Barriers Compliance Board. ACTION: Final rule. SUMMARY: We, the Architectural and Transportation Barriers Compliance Board (Access Board or Board), are revising and updating, in a single rulemaking, our standards for electronic and information technology developed, procured, maintained, or used by Federal agencies covered by section 508 of the Rehabilitation Act of 1973, as well as our guidelines for telecommunications equipment and customer premises equipment covered by Section 255 of the Communications Act of 1934. The revisions and updates to the section 508-based standards and section 255-based guidelines are intended to ensure that information and communication technology covered by the respective statutes is accessible to and usable by individuals with disabilities. DATES: This final rule is effective March 20, 2017. However, compliance with the section 508-based standards is not required until January 18, 2018. Compliance with the section 255-based guidelines is not required until the guidelines are adopted by the Federal Communications Commission. The incorporation by reference of certain publications listed in the final rule is approved by the Director of the Federal Register as of March 20, 2017. FOR FURTHER INFORMATION CONTACT: Timothy Creagan, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130016 (voice) or (202) 272\u20130074 (TTY). Or Bruce Bailey, Access Board, 1331 F Street NW., Suite 1000, Washington, DC 20004\u20131111. Telephone: (202) 272\u20130024 (voice) or (202) 272\u20130070 (TTY) Email addresses: 508@access-board.gov. SUPPLEMENTARY INFORMATION: I. Executive Summary A. Purpose and Legal Authority In this final rule, the Access Board is updating its existing Electronic and Information Technology Accessibility Standards under section 508 of the Rehabilitation Act of 1973, (\u2018\u2018508 Standards\u2019\u2019), as well as our Telecommunications Act Accessibility Guidelines under Section 255 of the Communications Act of 1934 (\u2018\u2018255 Guidelines\u2019\u2019). Given the passage of nearly two decades since their issuance, the existing 508 Standards and 255 Guidelines are in need of a \u2018\u2018refresh\u2019\u2019 in several important respects. This final rule is intended to, among other things, address advances in information and communication technology that have occurred since the guidelines and standards were issued in 1998 and 2000 respectively, harmonize with accessibility standards developed by standards organizations worldwide in recent years, and ensure consistency with the Board\u2019s regulations that have been promulgated since the late 1990s. The Revised 508 Standards and 255 Guidelines support the access needs of individuals with disabilities, \n\n**OUTPUT FORMAT**: Return ONLY a JSON object with enhanced analysis:\n{\n  \"is_discussing_508\": boolean,\n  \"compliance_explanation\": \"Detailed 2-3 sentence explanation referencing pipeline evidence\",\n  \"match_strength\": integer (1-10 rating of specificity and actionability),\n  \"specific_requirements\": [\"list of specific accessibility requirements found\"],\n  \"has_explicit_mention\": boolean,\n  \"alternative_regs_found\": [\"FAR 852-239-75\", \"BSA Commercial Items\", etc.],\n  \"false_positive_indicators\": [\"kaspersky_clause\", \"admin_language\", etc.],\n  \"procurement_context\": \"DIBBS/NECO/SAM/Unknown\",\n  \"is_cots_related\": boolean,\n  \"vendor_responsibilities\": [\"list of vendor accessibility obligations\"],\n  \"accessibility_standards_mentioned\": [\"WCAG 2.1\", \"Section 508\", etc.],\n  \"recommended_actions\": \"Brief description of needed improvements or confirmation of adequacy\",\n  \"quality_indicators\": [\"high\", \"medium\", \"low\"] assessment\n}\n",
+            "raw_response": "{\"is_discussing_508\": true, \"compliance_explanation\": \"The solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content, which require comprehensive Section 508 compliance analysis. However, the pipeline analysis did not find any meaningful matches to specific Section 508 standards, and there is no explicit mention of Section 508 requirements in the document.\", \"match_strength\": 3, \"specific_requirements\": [], \"has_explicit_mention\": false, \"alternative_regs_found\": [\"Federal Contracts Exception\"], \"false_positive_indicators\": [\"FAR 52.204-19 (Kaspersky prohibition)\", \"Administrative submission requirements\"], \"procurement_context\": \"SAM\", \"is_cots_related\": false, \"vendor_responsibilities\": [], \"accessibility_standards_mentioned\": [], \"recommended_actions\": \"The solicitation does not appear to adequately address Section 508 accessibility requirements for the ICT components involved. Additional language and specific requirements should be included to ensure the procured system is accessible to individuals with disabilities.\", \"quality_indicators\": \"low\"}",
+            "parsed_result": {
+              "is_discussing_508": true,
+              "compliance_explanation": "The solicitation contains multiple ICT components, including web-based software, hardware devices, and electronic content, which require comprehensive Section 508 compliance analysis. However, the pipeline analysis did not find any meaningful matches to specific Section 508 standards, and there is no explicit mention of Section 508 requirements in the document.",
+              "match_strength": 3,
+              "specific_requirements": [],
+              "has_explicit_mention": false,
+              "alternative_regs_found": [
+                "Federal Contracts Exception"
+              ],
+              "false_positive_indicators": [
+                "FAR 52.204-19 (Kaspersky prohibition)",
+                "Administrative submission requirements"
+              ],
+              "procurement_context": "SAM",
+              "is_cots_related": false,
+              "vendor_responsibilities": [],
+              "accessibility_standards_mentioned": [],
+              "recommended_actions": "The solicitation does not appear to adequately address Section 508 accessibility requirements for the ICT components involved. Additional language and specific requirements should be included to ensure the procured system is accessible to individuals with disabilities.",
+              "quality_indicators": "low"
+            },
+            "input_text_length": 1251,
+            "latency_ms": 3341.1591053009033
+          },
+          {
+            "stage": "recommendations",
+            "method": "generate_recommendations",
+            "model_id": "arn:aws:bedrock:us-east-2:637423570632:inference-profile/us.anthropic.claude-3-haiku-20240307-v1:0",
+            "prompt_text": "You are an expert Section 508 compliance analyst providing enhanced, actionable recommendations for a government solicitation based on comprehensive analysis.\n\n**ENHANCED ANALYSIS SUMMARY**:\n- **ICT Types Identified**: ICT Products, ICT Services, Electronic Content, Software, Hardware, Support Documentation & Services\n- **Current Compliance Status**: Compliant\n- **Vector Matches Found**: 0 (high-quality: 0)\n- **Explicit Section 508 Mention**: False\n- **Alternative Regulations Found**: Federal Contracts Exception\n- **COTS Product Identified**: False\n- **Procurement Context**: SAM\n- **Average Match Quality**: 0/1.0\n- **False Positives Detected**: False\n\n**ENHANCED RECOMMENDATION FRAMEWORK**:\n1. **Quality-Based Recommendations**:\n   - High quality matches: Focus on maintaining and expanding good practices\n   - Low quality matches: Emphasize specificity and actionable requirements\n   - False positives: Clarify actual accessibility vs. administrative requirements\n\n2. **Context-Specific Guidance**:\n   - **COTS Products**: Vendor responsibility, configuration, testing requirements\n   - **DIBBS/Navy Context**: Operational environment, alternative compliance paths\n   - **Alternative Regulations**: Build upon existing accessibility language\n   - **High-Risk ICT**: Comprehensive testing and validation requirements\n\n3. **Procurement-Specific Considerations**:\n   - Contract language improvements\n   - Vendor deliverable specifications\n   - Evaluation criteria enhancements\n   - Post-award compliance monitoring\n\n**TASK**: Generate 4-6 specific, actionable recommendations tailored to the analysis above. Each recommendation should be:\n- Specific to the identified ICT types and compliance gaps\n- Actionable with clear implementation steps\n- Appropriate for the procurement context and quality level\n- Focused on improving accessibility outcomes\n\n**SPECIAL FOCUS AREAS**:\n- **Quality Improvement**: Focus on specific, measurable accessibility requirements\n\n**OUTPUT FORMAT**: Return ONLY a JSON array of recommendation strings:\n[\"Specific recommendation 1...\", \"Specific recommendation 2...\", ...]\n\nEach recommendation should be 1-2 sentences and directly actionable.",
+            "raw_response": "[\"Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.\", \"Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.\", \"Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.\", \"Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.\", \"Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period.\"]",
+            "parsed_result": {
+              "items": [
+                "Maintain and expand upon the existing good accessibility practices for the ICT products, services, and content identified. Ensure that all new ICT developments adhere to the same high standards.",
+                "Incorporate specific, measurable accessibility requirements into the contract language, such as WCAG 2.1 AA conformance for all web-based content and software, and Section 508 compliance for all hardware and support documentation.",
+                "Require comprehensive accessibility testing and validation for any high-risk ICT components, such as mission-critical software or specialized hardware. Establish clear acceptance criteria and remediation processes.",
+                "Leverage the Federal Contracts Exception to build upon existing accessibility language and requirements, ensuring a cohesive approach across the procurement lifecycle.",
+                "Enhance the evaluation criteria to prioritize accessibility and usability, and include post-award compliance monitoring to ensure that the vendor maintains accessibility throughout the contract period."
+              ]
+            },
+            "input_text_length": 351,
+            "latency_ms": 3177.0260334014893
+          }
+        ]
+      }
+    ]
+  }
+}
